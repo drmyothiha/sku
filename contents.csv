@@ -1,0 +1,1359 @@
+level,type,code,title,contents_line,chapter_code,section_code,paragraph_code,subparagraph_code
+1,Chapter,01,Gastro-Intestinal System,01  Gastro-Intestinal System,01,,,
+2,Section,0101,Dyspepsia and gastro-oesophageal reflux disease,    0101  Dyspepsia and gastro-oesophageal reflux disease,01,0101,,
+3,Paragraph,010101,Antacids and simeticone,        010101  Antacids and simeticone,01,0101,010101,
+4,Subparagraph,0101010,Antacids and simeticone,            0101010  Antacids and simeticone,01,0101,010101,0101010
+4,Subparagraph,0101012,Sodium bicarbonate,            0101012  Sodium bicarbonate,01,0101,010101,0101012
+3,Paragraph,010102,Compound alginates and proprietary indigestion preparations,        010102  Compound alginates and proprietary indigestion preparations,01,0101,010102,
+4,Subparagraph,0101021,Compound Alginates and proprietary indigestion preparations,            0101021  Compound Alginates and proprietary indigestion preparations,01,0101,010102,0101021
+2,Section,0102,Antispasmodics and other drugs altering gut motility,    0102  Antispasmodics and other drugs altering gut motility,01,0102,,
+3,Paragraph,010200,Antispasmodics and other drugs altering gut motility,        010200  Antispasmodics and other drugs altering gut motility,01,0102,010200,
+4,Subparagraph,0102000,Antispasmodic and other drugs altering gut motility,            0102000  Antispasmodic and other drugs altering gut motility,01,0102,010200,0102000
+2,Section,0103,Antisecretory drugs and mucosal protectants,    0103  Antisecretory drugs and mucosal protectants,01,0103,,
+3,Paragraph,010300,Test for helicobacter pylori,        010300  Test for helicobacter pylori,01,0103,010300,
+4,Subparagraph,0103000,Test for helicobacter pylori,            0103000  Test for helicobacter pylori,01,0103,010300,0103000
+3,Paragraph,010301,H2-receptor antagonists,        010301  H2-receptor antagonists,01,0103,010301,
+4,Subparagraph,0103010,H2-Receptor antagonists,            0103010  H2-Receptor antagonists,01,0103,010301,0103010
+3,Paragraph,010302,Selective antimuscarinics,        010302  Selective antimuscarinics,01,0103,010302,
+4,Subparagraph,0103020,Selective antimuscarinics,            0103020  Selective antimuscarinics,01,0103,010302,0103020
+3,Paragraph,010303,Chelates and complexes,        010303  Chelates and complexes,01,0103,010303,
+4,Subparagraph,0103030,Chelates and complexes,            0103030  Chelates and complexes,01,0103,010303,0103030
+3,Paragraph,010304,Prostaglandin analogues,        010304  Prostaglandin analogues,01,0103,010304,
+4,Subparagraph,0103040,Prostaglandin analogues,            0103040  Prostaglandin analogues,01,0103,010304,0103040
+3,Paragraph,010305,Proton pump inhibitors,        010305  Proton pump inhibitors,01,0103,010305,
+4,Subparagraph,0103050,Proton pump inhibitors,            0103050  Proton pump inhibitors,01,0103,010305,0103050
+3,Paragraph,010306,Other antisecretory drugs and mucosal protectants,        010306  Other antisecretory drugs and mucosal protectants,01,0103,010306,
+4,Subparagraph,0103060,Other Ulcer-healing drugs,            0103060  Other Ulcer-healing drugs,01,0103,010306,0103060
+2,Section,0104,Acute diarrhoea,    0104  Acute diarrhoea,01,0104,,
+3,Paragraph,010401,Adsorbents and bulk-forming drugs,        010401  Adsorbents and bulk-forming drugs,01,0104,010401,
+4,Subparagraph,0104010,Adsorbents and bulk-forming drugs,            0104010  Adsorbents and bulk-forming drugs,01,0104,010401,0104010
+3,Paragraph,010402,Antimotility drugs,        010402  Antimotility drugs,01,0104,010402,
+4,Subparagraph,0104020,Antimotility drugs,            0104020  Antimotility drugs,01,0104,010402,0104020
+3,Paragraph,010403,Enkephalinase inhibitors,        010403  Enkephalinase inhibitors,01,0104,010403,
+4,Subparagraph,0104030,Enkephalinase inhibitors,            0104030  Enkephalinase inhibitors,01,0104,010403,0104030
+3,Paragraph,010404,Tryptophan hydroxylase inhibitors,        010404  Tryptophan hydroxylase inhibitors,01,0104,010404,
+4,Subparagraph,0104040,Tryptophan hydroxylase inhibitors,            0104040  Tryptophan hydroxylase inhibitors,01,0104,010404,0104040
+2,Section,0105,Chronic bowel disorders,    0105  Chronic bowel disorders,01,0105,,
+3,Paragraph,010501,Aminosalicylates,        010501  Aminosalicylates,01,0105,010501,
+4,Subparagraph,0105010,Aminosalicylates,            0105010  Aminosalicylates,01,0105,010501,0105010
+3,Paragraph,010502,Corticosteroids,        010502  Corticosteroids,01,0105,010502,
+4,Subparagraph,0105020,Corticosteroids,            0105020  Corticosteroids,01,0105,010502,0105020
+3,Paragraph,010503,Drugs affecting immune response,        010503  Drugs affecting immune response,01,0105,010503,
+4,Subparagraph,0105030,Drugs affecting immune response,            0105030  Drugs affecting immune response,01,0105,010503,0105030
+3,Paragraph,010504,Food allergy,        010504  Food allergy,01,0105,010504,
+4,Subparagraph,0105040,Food allergy,            0105040  Food allergy,01,0105,010504,0105040
+2,Section,0106,Laxatives,    0106  Laxatives,01,0106,,
+3,Paragraph,010601,Bulk-forming laxatives,        010601  Bulk-forming laxatives,01,0106,010601,
+4,Subparagraph,0106010,Bulk-forming laxatives,            0106010  Bulk-forming laxatives,01,0106,010601,0106010
+3,Paragraph,010602,Stimulant laxatives,        010602  Stimulant laxatives,01,0106,010602,
+4,Subparagraph,0106020,Stimulant laxatives,            0106020  Stimulant laxatives,01,0106,010602,0106020
+3,Paragraph,010603,Faecal softeners,        010603  Faecal softeners,01,0106,010603,
+4,Subparagraph,0106030,Faecal softeners,            0106030  Faecal softeners,01,0106,010603,0106030
+3,Paragraph,010604,Osmotic laxatives,        010604  Osmotic laxatives,01,0106,010604,
+4,Subparagraph,0106040,Osmotic laxatives,            0106040  Osmotic laxatives,01,0106,010604,0106040
+3,Paragraph,010605,Bowel cleansing preparations,        010605  Bowel cleansing preparations,01,0106,010605,
+4,Subparagraph,0106050,Bowel cleansing preparations,            0106050  Bowel cleansing preparations,01,0106,010605,0106050
+3,Paragraph,010606,Peripheral opioid-receptor antagonists,        010606  Peripheral opioid-receptor antagonists,01,0106,010606,
+4,Subparagraph,0106060,Peripheral opioid-receptor antagonists,            0106060  Peripheral opioid-receptor antagonists,01,0106,010606,0106060
+3,Paragraph,010607,Other drugs used in constipation,        010607  Other drugs used in constipation,01,0106,010607,
+4,Subparagraph,0106070,Other drugs used in constipation,            0106070  Other drugs used in constipation,01,0106,010607,0106070
+2,Section,0107,Local preparations for anal and rectal disorders,    0107  Local preparations for anal and rectal disorders,01,0107,,
+3,Paragraph,010701,Soothing haemorrhoidal preparations,        010701  Soothing haemorrhoidal preparations,01,0107,010701,
+4,Subparagraph,0107010,Soothing haemorrhoidal preparations,            0107010  Soothing haemorrhoidal preparations,01,0107,010701,0107010
+3,Paragraph,010702,Compound haemorrhoidal preparations with corticosteroid,        010702  Compound haemorrhoidal preparations with corticosteroid,01,0107,010702,
+4,Subparagraph,0107020,Compound haemorrhoidal preparations with corticosteroid,            0107020  Compound haemorrhoidal preparations with corticosteroid,01,0107,010702,0107020
+3,Paragraph,010703,Rectal sclerosants,        010703  Rectal sclerosants,01,0107,010703,
+4,Subparagraph,0107030,Rectal sclerosants,            0107030  Rectal sclerosants,01,0107,010703,0107030
+3,Paragraph,010704,Management of anal fissures,        010704  Management of anal fissures,01,0107,010704,
+4,Subparagraph,0107040,Management of anal fissures,            0107040  Management of anal fissures,01,0107,010704,0107040
+2,Section,0108,Stoma care,    0108  Stoma care,01,0108,,
+3,Paragraph,010801,Local care of stoma,        010801  Local care of stoma,01,0108,010801,
+4,Subparagraph,0108010,Local care of stoma,            0108010  Local care of stoma,01,0108,010801,0108010
+2,Section,0109,Drugs affecting intestinal secretions,    0109  Drugs affecting intestinal secretions,01,0109,,
+3,Paragraph,010901,Drugs affecting biliary composition and flow,        010901  Drugs affecting biliary composition and flow,01,0109,010901,
+4,Subparagraph,0109010,Drugs affecting biliary composition and flow,            0109010  Drugs affecting biliary composition and flow,01,0109,010901,0109010
+3,Paragraph,010904,Pancreatin,        010904  Pancreatin,01,0109,010904,
+4,Subparagraph,0109040,Pancreatin,            0109040  Pancreatin,01,0109,010904,0109040
+2,Section,0110,Drugs for hepatic disorders,    0110  Drugs for hepatic disorders,01,0110,,
+3,Paragraph,011001,Drugs for hepatic encephalopathy,        011001  Drugs for hepatic encephalopathy,01,0110,011001,
+4,Subparagraph,0110010,Drugs for hepatic encephalopathy,            0110010  Drugs for hepatic encephalopathy,01,0110,011001,0110010
+1,Chapter,02,Cardiovascular System,02  Cardiovascular System,02,,,
+2,Section,0201,Positive inotropic drugs,    0201  Positive inotropic drugs,02,0201,,
+3,Paragraph,020101,Cardiac glycosides,        020101  Cardiac glycosides,02,0201,020101,
+4,Subparagraph,0201010,Cardiac glycosides,            0201010  Cardiac glycosides,02,0201,020101,0201010
+3,Paragraph,020102,Phosphodiesterase Type-3 inhibitors,        020102  Phosphodiesterase Type-3 inhibitors,02,0201,020102,
+4,Subparagraph,0201020,Phosphodiesterase Type-3 inhibitors,            0201020  Phosphodiesterase Type-3 inhibitors,02,0201,020102,0201020
+2,Section,0202,Diuretics,    0202  Diuretics,02,0202,,
+3,Paragraph,020201,Thiazides and related diuretics,        020201  Thiazides and related diuretics,02,0202,020201,
+4,Subparagraph,0202010,Thiazides and related diuretics,            0202010  Thiazides and related diuretics,02,0202,020201,0202010
+3,Paragraph,020202,Loop diuretics,        020202  Loop diuretics,02,0202,020202,
+4,Subparagraph,0202020,Loop diuretics,            0202020  Loop diuretics,02,0202,020202,0202020
+3,Paragraph,020203,Potassium-sparing diuretics and aldosterone antagonists,        020203  Potassium-sparing diuretics and aldosterone antagonists,02,0202,020203,
+4,Subparagraph,0202030,Potassium-sparing diuretics and aldosterone antagonists,            0202030  Potassium-sparing diuretics and aldosterone antagonists,02,0202,020203,0202030
+3,Paragraph,020204,Potassium sparing diuretics and compounds,        020204  Potassium sparing diuretics and compounds,02,0202,020204,
+4,Subparagraph,0202040,Potassium sparing diuretics and compounds,            0202040  Potassium sparing diuretics and compounds,02,0202,020204,0202040
+3,Paragraph,020205,Osmotic diuretics,        020205  Osmotic diuretics,02,0202,020205,
+4,Subparagraph,0202050,Osmotic diuretics,            0202050  Osmotic diuretics,02,0202,020205,0202050
+3,Paragraph,020208,Diuretics with potassium,        020208  Diuretics with potassium,02,0202,020208,
+4,Subparagraph,0202080,Diuretics with potassium,            0202080  Diuretics with potassium,02,0202,020208,0202080
+2,Section,0203,Anti-arrhythmic drugs,    0203  Anti-arrhythmic drugs,02,0203,,
+3,Paragraph,020302,Drugs for arrhythmias,        020302  Drugs for arrhythmias,02,0203,020302,
+4,Subparagraph,0203020,Drugs for arrhythmias,            0203020  Drugs for arrhythmias,02,0203,020302,0203020
+2,Section,0204,Beta-adrenoceptor blocking drugs,    0204  Beta-adrenoceptor blocking drugs,02,0204,,
+3,Paragraph,020400,Beta-adrenoceptor blocking drugs,        020400  Beta-adrenoceptor blocking drugs,02,0204,020400,
+4,Subparagraph,0204000,Beta-adrenoceptor blocking drugs,            0204000  Beta-adrenoceptor blocking drugs,02,0204,020400,0204000
+2,Section,0205,Hypertension and heart failure,    0205  Hypertension and heart failure,02,0205,,
+3,Paragraph,020501,Vasodilator antihypertensive drugs,        020501  Vasodilator antihypertensive drugs,02,0205,020501,
+4,Subparagraph,0205010,Vasodilator antihypertensive drugs,            0205010  Vasodilator antihypertensive drugs,02,0205,020501,0205010
+3,Paragraph,020502,Centrally-acting antihypertensive drugs,        020502  Centrally-acting antihypertensive drugs,02,0205,020502,
+4,Subparagraph,0205020,Centrally-acting antihypertensive drugs,            0205020  Centrally-acting antihypertensive drugs,02,0205,020502,0205020
+3,Paragraph,020503,Adrenergic neurone blocking drugs,        020503  Adrenergic neurone blocking drugs,02,0205,020503,
+4,Subparagraph,0205030,Adrenergic neurone blocking drugs,            0205030  Adrenergic neurone blocking drugs,02,0205,020503,0205030
+3,Paragraph,020504,Alpha-adrenoceptor blocking drugs,        020504  Alpha-adrenoceptor blocking drugs,02,0205,020504,
+4,Subparagraph,0205040,Alpha-adrenoceptor blocking drugs,            0205040  Alpha-adrenoceptor blocking drugs,02,0205,020504,0205040
+3,Paragraph,020505,Renin-angiotensin system drugs,        020505  Renin-angiotensin system drugs,02,0205,020505,
+4,Subparagraph,0205051,Angiotensin-converting enzyme inhibitors,            0205051  Angiotensin-converting enzyme inhibitors,02,0205,020505,0205051
+4,Subparagraph,0205052,Angiotensin-II receptor antagonists,            0205052  Angiotensin-II receptor antagonists,02,0205,020505,0205052
+4,Subparagraph,0205053,Renin inhibitors,            0205053  Renin inhibitors,02,0205,020505,0205053
+3,Paragraph,020506,Ganglion-blocking drugs,        020506  Ganglion-blocking drugs,02,0205,020506,
+4,Subparagraph,0205060,Ganglion-blocking drugs,            0205060  Ganglion-blocking drugs,02,0205,020506,0205060
+3,Paragraph,020508,Other adrenergic neurone blocking drugs,        020508  Other adrenergic neurone blocking drugs,02,0205,020508,
+4,Subparagraph,0205080,Other adrenergic neurone blocking drugs,            0205080  Other adrenergic neurone blocking drugs,02,0205,020508,0205080
+2,Section,0206,"Nitrates, calcium-channel blockers & other antianginal drugs","    0206  Nitrates, calcium-channel blockers & other antianginal drugs",02,0206,,
+3,Paragraph,020601,Nitrates,        020601  Nitrates,02,0206,020601,
+4,Subparagraph,0206010,Nitrates,            0206010  Nitrates,02,0206,020601,0206010
+3,Paragraph,020602,Calcium-channel blockers,        020602  Calcium-channel blockers,02,0206,020602,
+4,Subparagraph,0206020,Calcium-channel blockers,            0206020  Calcium-channel blockers,02,0206,020602,0206020
+3,Paragraph,020603,Other antianginal drugs,        020603  Other antianginal drugs,02,0206,020603,
+4,Subparagraph,0206030,Other antianginal drugs,            0206030  Other antianginal drugs,02,0206,020603,0206030
+3,Paragraph,020604,Peripheral vasodilators and related drugs,        020604  Peripheral vasodilators and related drugs,02,0206,020604,
+4,Subparagraph,0206040,Peripheral vasodilators and related drugs,            0206040  Peripheral vasodilators and related drugs,02,0206,020604,0206040
+2,Section,0207,Sympathomimetics and other vasoconstrictor drugs,    0207  Sympathomimetics and other vasoconstrictor drugs,02,0207,,
+3,Paragraph,020701,Inotropic sympathomimetics,        020701  Inotropic sympathomimetics,02,0207,020701,
+4,Subparagraph,0207010,Inotropic sympathomimetics,            0207010  Inotropic sympathomimetics,02,0207,020701,0207010
+3,Paragraph,020702,Vasoconstrictor sympathomimetics,        020702  Vasoconstrictor sympathomimetics,02,0207,020702,
+4,Subparagraph,0207020,Vasoconstrictor sympathomimetics,            0207020  Vasoconstrictor sympathomimetics,02,0207,020702,0207020
+3,Paragraph,020703,Cardiopulmonary resuscitation,        020703  Cardiopulmonary resuscitation,02,0207,020703,
+4,Subparagraph,0207030,Cardiopulmonary resuscitation,            0207030  Cardiopulmonary resuscitation,02,0207,020703,0207030
+2,Section,0208,Anticoagulants and protamine,    0208  Anticoagulants and protamine,02,0208,,
+3,Paragraph,020801,Parenteral anticoagulants,        020801  Parenteral anticoagulants,02,0208,020801,
+4,Subparagraph,0208010,Parenteral anticoagulants,            0208010  Parenteral anticoagulants,02,0208,020801,0208010
+3,Paragraph,020802,Oral anticoagulants,        020802  Oral anticoagulants,02,0208,020802,
+4,Subparagraph,0208020,Oral anticoagulants,            0208020  Oral anticoagulants,02,0208,020802,0208020
+3,Paragraph,020803,Protamine sulfate,        020803  Protamine sulfate,02,0208,020803,
+4,Subparagraph,0208030,Protamine sulfate,            0208030  Protamine sulfate,02,0208,020803,0208030
+3,Paragraph,020804,Idarucizumab,        020804  Idarucizumab,02,0208,020804,
+4,Subparagraph,0208040,Idarucizumab,            0208040  Idarucizumab,02,0208,020804,0208040
+2,Section,0209,Antiplatelet drugs,    0209  Antiplatelet drugs,02,0209,,
+3,Paragraph,020900,Antiplatelet drugs,        020900  Antiplatelet drugs,02,0209,020900,
+4,Subparagraph,0209000,Antiplatelet drugs,            0209000  Antiplatelet drugs,02,0209,020900,0209000
+2,Section,0210,"Stable angina, acute coronary syndromes and fibrinolysis","    0210  Stable angina, acute coronary syndromes and fibrinolysis",02,0210,,
+3,Paragraph,021002,Fibrinolytic drugs,        021002  Fibrinolytic drugs,02,0210,021002,
+4,Subparagraph,0210020,Fibrinolytic drugs,            0210020  Fibrinolytic drugs,02,0210,021002,0210020
+2,Section,0211,Antifibrinolytic drugs and haemostatics,    0211  Antifibrinolytic drugs and haemostatics,02,0211,,
+3,Paragraph,021100,Antifibrinolytic drugs and haemostatics,        021100  Antifibrinolytic drugs and haemostatics,02,0211,021100,
+4,Subparagraph,0211000,Antifibrinolytic drugs and haemostatics,            0211000  Antifibrinolytic drugs and haemostatics,02,0211,021100,0211000
+2,Section,0212,Lipid-regulating drugs,    0212  Lipid-regulating drugs,02,0212,,
+3,Paragraph,021200,Lipid-regulating drugs,        021200  Lipid-regulating drugs,02,0212,021200,
+4,Subparagraph,0212000,Lipid-regulating drugs,            0212000  Lipid-regulating drugs,02,0212,021200,0212000
+2,Section,0213,Local sclerosants,    0213  Local sclerosants,02,0213,,
+3,Paragraph,021300,Local sclerosants,        021300  Local sclerosants,02,0213,021300,
+4,Subparagraph,0213000,Local sclerosants,            0213000  Local sclerosants,02,0213,021300,0213000
+1,Chapter,03,Respiratory System,03  Respiratory System,03,,,
+2,Section,0301,Bronchodilators,    0301  Bronchodilators,03,0301,,
+3,Paragraph,030101,Adrenoceptor agonists,        030101  Adrenoceptor agonists,03,0301,030101,
+4,Subparagraph,0301011,Selective beta(2)-agonists,            0301011  Selective beta(2)-agonists,03,0301,030101,0301011
+4,Subparagraph,0301012,Other andrenoceptor agonists,            0301012  Other andrenoceptor agonists,03,0301,030101,0301012
+3,Paragraph,030102,Antimuscarinic bronchodilators,        030102  Antimuscarinic bronchodilators,03,0301,030102,
+4,Subparagraph,0301020,Antimuscarinic bronchodilators,            0301020  Antimuscarinic bronchodilators,03,0301,030102,0301020
+3,Paragraph,030103,Theophylline,        030103  Theophylline,03,0301,030103,
+4,Subparagraph,0301030,Theophylline,            0301030  Theophylline,03,0301,030103,0301030
+3,Paragraph,030104,Compound bronchodilator preparations,        030104  Compound bronchodilator preparations,03,0301,030104,
+4,Subparagraph,0301040,Compound bronchodilator preparations,            0301040  Compound bronchodilator preparations,03,0301,030104,0301040
+2,Section,0302,Corticosteroids (respiratory),    0302  Corticosteroids (respiratory),03,0302,,
+3,Paragraph,030200,Corticosteroids (respiratory),        030200  Corticosteroids (respiratory),03,0302,030200,
+4,Subparagraph,0302000,Corticosteroids (respiratory),            0302000  Corticosteroids (respiratory),03,0302,030200,0302000
+2,Section,0303,"Cromoglycate, leukotriene and phosphodesterase type-4 inhib","    0303  Cromoglycate, leukotriene and phosphodesterase type-4 inhib",03,0303,,
+3,Paragraph,030301,Cromoglycate and related therapy,        030301  Cromoglycate and related therapy,03,0303,030301,
+4,Subparagraph,0303010,Cromoglycate and related therapy,            0303010  Cromoglycate and related therapy,03,0303,030301,0303010
+3,Paragraph,030302,Leukotriene receptor antagonists,        030302  Leukotriene receptor antagonists,03,0303,030302,
+4,Subparagraph,0303020,Leukotriene receptor antagonists,            0303020  Leukotriene receptor antagonists,03,0303,030302,0303020
+3,Paragraph,030303,Phosphodiesterase Type-4 inhibitors,        030303  Phosphodiesterase Type-4 inhibitors,03,0303,030303,
+4,Subparagraph,0303030,Phosphodiesterase Type-4 inhibitors,            0303030  Phosphodiesterase Type-4 inhibitors,03,0303,030303,0303030
+2,Section,0304,"Antihistamines, hyposensitisation and allergic emergencies","    0304  Antihistamines, hyposensitisation and allergic emergencies",03,0304,,
+3,Paragraph,030401,Antihistamines,        030401  Antihistamines,03,0304,030401,
+4,Subparagraph,0304010,Antihistamines,            0304010  Antihistamines,03,0304,030401,0304010
+3,Paragraph,030402,Allergen immunotherapy,        030402  Allergen immunotherapy,03,0304,030402,
+4,Subparagraph,0304020,Allergen immunotherapy,            0304020  Allergen immunotherapy,03,0304,030402,0304020
+3,Paragraph,030403,Allergic emergencies,        030403  Allergic emergencies,03,0304,030403,
+4,Subparagraph,0304030,Allergic emergencies,            0304030  Allergic emergencies,03,0304,030403,0304030
+2,Section,0305,Respiratory stimulants and pulmonary surfactants,    0305  Respiratory stimulants and pulmonary surfactants,03,0305,,
+3,Paragraph,030501,Respiratory stimulants,        030501  Respiratory stimulants,03,0305,030501,
+4,Subparagraph,0305010,Respiratory stimulants,            0305010  Respiratory stimulants,03,0305,030501,0305010
+2,Section,0307,Mucolytics,    0307  Mucolytics,03,0307,,
+3,Paragraph,030700,Mucolytics,        030700  Mucolytics,03,0307,030700,
+4,Subparagraph,0307000,Mucolytics,            0307000  Mucolytics,03,0307,030700,0307000
+2,Section,0308,Aromatic inhalations,    0308  Aromatic inhalations,03,0308,,
+3,Paragraph,030800,Aromatic inhalations,        030800  Aromatic inhalations,03,0308,030800,
+4,Subparagraph,0308000,Aromatic inhalations,            0308000  Aromatic inhalations,03,0308,030800,0308000
+2,Section,0309,Cough preparations,    0309  Cough preparations,03,0309,,
+3,Paragraph,030901,Cough suppressants,        030901  Cough suppressants,03,0309,030901,
+4,Subparagraph,0309010,Cough suppressants,            0309010  Cough suppressants,03,0309,030901,0309010
+3,Paragraph,030902,Expectorant and demulcent cough preparations,        030902  Expectorant and demulcent cough preparations,03,0309,030902,
+4,Subparagraph,0309020,Expectorant and demulcent cough preparations,            0309020  Expectorant and demulcent cough preparations,03,0309,030902,0309020
+2,Section,0310,Systemic nasal decongestants,    0310  Systemic nasal decongestants,03,0310,,
+3,Paragraph,031000,Systemic nasal decongestants,        031000  Systemic nasal decongestants,03,0310,031000,
+4,Subparagraph,0310000,Systemic nasal decongestants,            0310000  Systemic nasal decongestants,03,0310,031000,0310000
+2,Section,0311,Antifibrotics,    0311  Antifibrotics,03,0311,,
+3,Paragraph,031101,Antifibrotics,        031101  Antifibrotics,03,0311,031101,
+4,Subparagraph,0311010,Antifibrotics,            0311010  Antifibrotics,03,0311,031101,0311010
+1,Chapter,04,Central Nervous System,04  Central Nervous System,04,,,
+2,Section,0401,Hypnotics and anxiolytics,    0401  Hypnotics and anxiolytics,04,0401,,
+3,Paragraph,040101,Hypnotics,        040101  Hypnotics,04,0401,040101,
+4,Subparagraph,0401010,Hypnotics,            0401010  Hypnotics,04,0401,040101,0401010
+3,Paragraph,040102,Anxiolytics,        040102  Anxiolytics,04,0401,040102,
+4,Subparagraph,0401020,Anxiolytics,            0401020  Anxiolytics,04,0401,040102,0401020
+3,Paragraph,040103,Barbiturates,        040103  Barbiturates,04,0401,040103,
+4,Subparagraph,0401030,Barbiturates,            0401030  Barbiturates,04,0401,040103,0401030
+3,Paragraph,040104,Other hypnotics and anxiolytics,        040104  Other hypnotics and anxiolytics,04,0401,040104,
+4,Subparagraph,0401040,Other hypnotics and anxiolytics,            0401040  Other hypnotics and anxiolytics,04,0401,040104,0401040
+2,Section,0402,Drugs used in psychoses and related disorders,    0402  Drugs used in psychoses and related disorders,04,0402,,
+3,Paragraph,040201,Antipsychotic drugs,        040201  Antipsychotic drugs,04,0402,040201,
+4,Subparagraph,0402010,Antipsychotic drugs,            0402010  Antipsychotic drugs,04,0402,040201,0402010
+3,Paragraph,040202,Antipsychotic depot injections,        040202  Antipsychotic depot injections,04,0402,040202,
+4,Subparagraph,0402020,Antipsychotic depot injections,            0402020  Antipsychotic depot injections,04,0402,040202,0402020
+3,Paragraph,040203,Drugs used for mania and hypomania,        040203  Drugs used for mania and hypomania,04,0402,040203,
+4,Subparagraph,0402030,Drugs used for mania and hypomania,            0402030  Drugs used for mania and hypomania,04,0402,040203,0402030
+2,Section,0403,Antidepressant drugs,    0403  Antidepressant drugs,04,0403,,
+3,Paragraph,040301,Tricyclic and related antidepressant drugs,        040301  Tricyclic and related antidepressant drugs,04,0403,040301,
+4,Subparagraph,0403010,Tricyclic and related antidepressant drugs,            0403010  Tricyclic and related antidepressant drugs,04,0403,040301,0403010
+3,Paragraph,040302,Monoamine-oxidase inhibitors (maois),        040302  Monoamine-oxidase inhibitors (maois),04,0403,040302,
+4,Subparagraph,0403020,Monoamine-oxidase inhibitors (maois),            0403020  Monoamine-oxidase inhibitors (maois),04,0403,040302,0403020
+3,Paragraph,040303,Selective serotonin re-uptake inhibitors,        040303  Selective serotonin re-uptake inhibitors,04,0403,040303,
+4,Subparagraph,0403030,Selective serotonin re-uptake inhibitors,            0403030  Selective serotonin re-uptake inhibitors,04,0403,040303,0403030
+3,Paragraph,040304,Other antidepressant drugs,        040304  Other antidepressant drugs,04,0403,040304,
+4,Subparagraph,0403040,Other antidepressant drugs,            0403040  Other antidepressant drugs,04,0403,040304,0403040
+2,Section,0404,CNS stimulants and drugs used for ADHD,    0404  CNS stimulants and drugs used for ADHD,04,0404,,
+3,Paragraph,040400,CNS stimulants and drugs used for ADHD,        040400  CNS stimulants and drugs used for ADHD,04,0404,040400,
+4,Subparagraph,0404000,CNS Stimulants and drugs used for ADHD,            0404000  CNS Stimulants and drugs used for ADHD,04,0404,040400,0404000
+2,Section,0405,Drugs used in the treatment of obesity,    0405  Drugs used in the treatment of obesity,04,0405,,
+3,Paragraph,040501,Gastro-intestinal anti-obesity drugs,        040501  Gastro-intestinal anti-obesity drugs,04,0405,040501,
+4,Subparagraph,0405010,Gastro-intestinal anti-obesity drugs,            0405010  Gastro-intestinal anti-obesity drugs,04,0405,040501,0405010
+3,Paragraph,040502,Centrally-acting appetite suppressants,        040502  Centrally-acting appetite suppressants,04,0405,040502,
+4,Subparagraph,0405020,Centrally-acting appetite suppressants,            0405020  Centrally-acting appetite suppressants,04,0405,040502,0405020
+2,Section,0406,Drugs used in nausea and vertigo,    0406  Drugs used in nausea and vertigo,04,0406,,
+3,Paragraph,040600,Drugs used in nausea and vertigo,        040600  Drugs used in nausea and vertigo,04,0406,040600,
+4,Subparagraph,0406000,Drugs used in nausea and vertigo,            0406000  Drugs used in nausea and vertigo,04,0406,040600,0406000
+2,Section,0407,Analgesics,    0407  Analgesics,04,0407,,
+3,Paragraph,040701,Non-opioid analgesics and compound preparations,        040701  Non-opioid analgesics and compound preparations,04,0407,040701,
+4,Subparagraph,0407010,Non-opioid analgesics and compound preparations,            0407010  Non-opioid analgesics and compound preparations,04,0407,040701,0407010
+3,Paragraph,040702,Opioid analgesics,        040702  Opioid analgesics,04,0407,040702,
+4,Subparagraph,0407020,Opioid analgesics,            0407020  Opioid analgesics,04,0407,040702,0407020
+3,Paragraph,040703,Neuropathic pain,        040703  Neuropathic pain,04,0407,040703,
+4,Subparagraph,0407030,Neuropathic pain,            0407030  Neuropathic pain,04,0407,040703,0407030
+3,Paragraph,040704,Antimigraine drugs,        040704  Antimigraine drugs,04,0407,040704,
+4,Subparagraph,0407041,Treatment of acute migraine,            0407041  Treatment of acute migraine,04,0407,040704,0407041
+4,Subparagraph,0407042,Prophylaxis of migraine,            0407042  Prophylaxis of migraine,04,0407,040704,0407042
+2,Section,0408,Antiepileptic drugs,    0408  Antiepileptic drugs,04,0408,,
+3,Paragraph,040801,Control of epilepsy,        040801  Control of epilepsy,04,0408,040801,
+4,Subparagraph,0408010,Control of epilepsy,            0408010  Control of epilepsy,04,0408,040801,0408010
+3,Paragraph,040802,Drugs used in status epilepticus,        040802  Drugs used in status epilepticus,04,0408,040802,
+4,Subparagraph,0408020,Drugs used in status epilepticus,            0408020  Drugs used in status epilepticus,04,0408,040802,0408020
+2,Section,0409,Drugs used in parkinsonism and related disorders,    0409  Drugs used in parkinsonism and related disorders,04,0409,,
+3,Paragraph,040901,Dopaminergic drugs used in parkinsonism,        040901  Dopaminergic drugs used in parkinsonism,04,0409,040901,
+4,Subparagraph,0409010,Dopaminergic drugs used in parkinsonism,            0409010  Dopaminergic drugs used in parkinsonism,04,0409,040901,0409010
+3,Paragraph,040902,Antimuscarinic drugs used in parkinsonism,        040902  Antimuscarinic drugs used in parkinsonism,04,0409,040902,
+4,Subparagraph,0409020,Antimuscarinic drugs used in parkinsonism,            0409020  Antimuscarinic drugs used in parkinsonism,04,0409,040902,0409020
+3,Paragraph,040903,"Essential tremor,chorea,tics and related disorders","        040903  Essential tremor,chorea,tics and related disorders",04,0409,040903,
+4,Subparagraph,0409030,"Essential tremor,chorea,tics and related disorders","            0409030  Essential tremor,chorea,tics and related disorders",04,0409,040903,0409030
+2,Section,0410,Drugs used in substance dependence,    0410  Drugs used in substance dependence,04,0410,,
+3,Paragraph,041001,Alcohol dependence,        041001  Alcohol dependence,04,0410,041001,
+4,Subparagraph,0410010,Alcohol dependence,            0410010  Alcohol dependence,04,0410,041001,0410010
+3,Paragraph,041002,Nicotine dependence,        041002  Nicotine dependence,04,0410,041002,
+4,Subparagraph,0410020,Nicotine dependence,            0410020  Nicotine dependence,04,0410,041002,0410020
+3,Paragraph,041003,Opioid dependence,        041003  Opioid dependence,04,0410,041003,
+4,Subparagraph,0410030,Opioid dependence,            0410030  Opioid dependence,04,0410,041003,0410030
+2,Section,0411,Drugs for dementia,    0411  Drugs for dementia,04,0411,,
+3,Paragraph,041100,Dementia,        041100  Dementia,04,0411,041100,
+4,Subparagraph,0411000,Drugs for dementia,            0411000  Drugs for dementia,04,0411,041100,0411000
+1,Chapter,05,Infections,05  Infections,05,,,
+2,Section,0501,Antibacterial drugs,    0501  Antibacterial drugs,05,0501,,
+3,Paragraph,050101,Penicillins,        050101  Penicillins,05,0501,050101,
+4,Subparagraph,0501011,Benzylpenicillin and phenoxymethylpenicillin,            0501011  Benzylpenicillin and phenoxymethylpenicillin,05,0501,050101,0501011
+4,Subparagraph,0501012,Penicillinase-resistant penicillins,            0501012  Penicillinase-resistant penicillins,05,0501,050101,0501012
+4,Subparagraph,0501013,Broad-spectrum penicillins,            0501013  Broad-spectrum penicillins,05,0501,050101,0501013
+4,Subparagraph,0501014,Antipseudomonal penicillins,            0501014  Antipseudomonal penicillins,05,0501,050101,0501014
+4,Subparagraph,0501015,Mecillinams,            0501015  Mecillinams,05,0501,050101,0501015
+3,Paragraph,050102,Cephalosporins and other beta-lactams,        050102  Cephalosporins and other beta-lactams,05,0501,050102,
+4,Subparagraph,0501020,Cephalosporins and other beta-lactams,            0501020  Cephalosporins and other beta-lactams,05,0501,050102,0501020
+4,Subparagraph,0501021,Cephalosporins,            0501021  Cephalosporins,05,0501,050102,0501021
+4,Subparagraph,0501022,Carbapenems,            0501022  Carbapenems,05,0501,050102,0501022
+4,Subparagraph,0501023,Other beta-lactam antibiotics,            0501023  Other beta-lactam antibiotics,05,0501,050102,0501023
+4,Subparagraph,0501024,Other cephalosporin combinations,            0501024  Other cephalosporin combinations,05,0501,050102,0501024
+3,Paragraph,050103,Tetracyclines,        050103  Tetracyclines,05,0501,050103,
+4,Subparagraph,0501030,Tetracyclines,            0501030  Tetracyclines,05,0501,050103,0501030
+3,Paragraph,050104,Aminoglycosides,        050104  Aminoglycosides,05,0501,050104,
+4,Subparagraph,0501040,Aminoglycosides,            0501040  Aminoglycosides,05,0501,050104,0501040
+3,Paragraph,050105,Macrolides,        050105  Macrolides,05,0501,050105,
+4,Subparagraph,0501050,Macrolides,            0501050  Macrolides,05,0501,050105,0501050
+3,Paragraph,050106,Clindamycin and lincomycin,        050106  Clindamycin and lincomycin,05,0501,050106,
+4,Subparagraph,0501060,Clindamycin and lincomycin,            0501060  Clindamycin and lincomycin,05,0501,050106,0501060
+3,Paragraph,050107,Some other antibacterials,        050107  Some other antibacterials,05,0501,050107,
+4,Subparagraph,0501070,Some other antibacterials,            0501070  Some other antibacterials,05,0501,050107,0501070
+3,Paragraph,050108,Sulfonamides and trimethoprim,        050108  Sulfonamides and trimethoprim,05,0501,050108,
+4,Subparagraph,0501080,Sulfonamides and trimethoprim,            0501080  Sulfonamides and trimethoprim,05,0501,050108,0501080
+3,Paragraph,050109,Antituberculosis drugs,        050109  Antituberculosis drugs,05,0501,050109,
+4,Subparagraph,0501090,Antituberculosis drugs,            0501090  Antituberculosis drugs,05,0501,050109,0501090
+3,Paragraph,050110,Antileprotic drugs,        050110  Antileprotic drugs,05,0501,050110,
+4,Subparagraph,0501100,Antileprotic drugs,            0501100  Antileprotic drugs,05,0501,050110,0501100
+3,Paragraph,050111,"Metronidazole, tinidazole and ornidazole","        050111  Metronidazole, tinidazole and ornidazole",05,0501,050111,
+4,Subparagraph,0501110,"Metronidazole, tinidazole and ornidazole","            0501110  Metronidazole, tinidazole and ornidazole",05,0501,050111,0501110
+3,Paragraph,050112,Quinolones,        050112  Quinolones,05,0501,050112,
+4,Subparagraph,0501120,Quinolones,            0501120  Quinolones,05,0501,050112,0501120
+3,Paragraph,050113,Urinary-tract infections,        050113  Urinary-tract infections,05,0501,050113,
+4,Subparagraph,0501130,Urinary-tract infections,            0501130  Urinary-tract infections,05,0501,050113,0501130
+2,Section,0502,Antifungal drugs,    0502  Antifungal drugs,05,0502,,
+3,Paragraph,050201,Triazole antifungals,        050201  Triazole antifungals,05,0502,050201,
+4,Subparagraph,0502010,Triazole antifungals,            0502010  Triazole antifungals,05,0502,050201,0502010
+3,Paragraph,050202,Imidazole antifungals,        050202  Imidazole antifungals,05,0502,050202,
+4,Subparagraph,0502020,Imidazole antifungals,            0502020  Imidazole antifungals,05,0502,050202,0502020
+3,Paragraph,050203,Polyene antifungals,        050203  Polyene antifungals,05,0502,050203,
+4,Subparagraph,0502030,Polyene antifungals,            0502030  Polyene antifungals,05,0502,050203,0502030
+3,Paragraph,050204,Echinocandin antifungals,        050204  Echinocandin antifungals,05,0502,050204,
+4,Subparagraph,0502040,Echinocandin antifungals,            0502040  Echinocandin antifungals,05,0502,050204,0502040
+3,Paragraph,050205,Other antifungals,        050205  Other antifungals,05,0502,050205,
+4,Subparagraph,0502050,Other antifungals,            0502050  Other antifungals,05,0502,050205,0502050
+2,Section,0503,Antiviral drugs,    0503  Antiviral drugs,05,0503,,
+3,Paragraph,050301,HIV infection,        050301  HIV infection,05,0503,050301,
+4,Subparagraph,0503010,HIV infection,            0503010  HIV infection,05,0503,050301,0503010
+3,Paragraph,050302,Herpesvirus infections,        050302  Herpesvirus infections,05,0503,050302,
+4,Subparagraph,0503021,Herpes simplex and varicella-zoster,            0503021  Herpes simplex and varicella-zoster,05,0503,050302,0503021
+4,Subparagraph,0503022,Cytomegalovirus infection,            0503022  Cytomegalovirus infection,05,0503,050302,0503022
+3,Paragraph,050303,Viral hepatitis,        050303  Viral hepatitis,05,0503,050303,
+4,Subparagraph,0503031,Chronic hepatitis B,            0503031  Chronic hepatitis B,05,0503,050303,0503031
+4,Subparagraph,0503032,Chronic hepatitis C,            0503032  Chronic hepatitis C,05,0503,050303,0503032
+3,Paragraph,050304,Influenza,        050304  Influenza,05,0503,050304,
+4,Subparagraph,0503040,Influenza,            0503040  Influenza,05,0503,050304,0503040
+3,Paragraph,050305,Respiratory syncytial virus,        050305  Respiratory syncytial virus,05,0503,050305,
+4,Subparagraph,0503050,Respiratory syncytial virus,            0503050  Respiratory syncytial virus,05,0503,050305,0503050
+3,Paragraph,050306,Coronavirus,        050306  Coronavirus,05,0503,050306,
+4,Subparagraph,0503060,Coronavirus,            0503060  Coronavirus,05,0503,050306,0503060
+2,Section,0504,Antiprotozoal drugs,    0504  Antiprotozoal drugs,05,0504,,
+3,Paragraph,050401,Antimalarials,        050401  Antimalarials,05,0504,050401,
+4,Subparagraph,0504010,Antimalarials,            0504010  Antimalarials,05,0504,050401,0504010
+3,Paragraph,050402,Amoebicides,        050402  Amoebicides,05,0504,050402,
+4,Subparagraph,0504020,Amoebicides,            0504020  Amoebicides,05,0504,050402,0504020
+3,Paragraph,050404,Antigiardial drugs,        050404  Antigiardial drugs,05,0504,050404,
+4,Subparagraph,0504040,Antigiardial drugs,            0504040  Antigiardial drugs,05,0504,050404,0504040
+3,Paragraph,050405,Leishmaniacides,        050405  Leishmaniacides,05,0504,050405,
+4,Subparagraph,0504050,Leishmaniacides,            0504050  Leishmaniacides,05,0504,050405,0504050
+3,Paragraph,050406,Trypanocides,        050406  Trypanocides,05,0504,050406,
+4,Subparagraph,0504060,Trypanocides,            0504060  Trypanocides,05,0504,050406,0504060
+3,Paragraph,050408,Drugs for pneumocystis pneumonia,        050408  Drugs for pneumocystis pneumonia,05,0504,050408,
+4,Subparagraph,0504080,Drugs for pneumocystis pneumonia,            0504080  Drugs for pneumocystis pneumonia,05,0504,050408,0504080
+2,Section,0505,Anthelmintics,    0505  Anthelmintics,05,0505,,
+3,Paragraph,050501,Drugs for threadworms,        050501  Drugs for threadworms,05,0505,050501,
+4,Subparagraph,0505010,Drugs for threadworms,            0505010  Drugs for threadworms,05,0505,050501,0505010
+3,Paragraph,050502,Ascaricides,        050502  Ascaricides,05,0505,050502,
+4,Subparagraph,0505020,Ascaricides,            0505020  Ascaricides,05,0505,050502,0505020
+3,Paragraph,050503,Drugs for tapeworm infections,        050503  Drugs for tapeworm infections,05,0505,050503,
+4,Subparagraph,0505030,Drugs for tapeworm infections,            0505030  Drugs for tapeworm infections,05,0505,050503,0505030
+3,Paragraph,050505,Schistosomicides,        050505  Schistosomicides,05,0505,050505,
+4,Subparagraph,0505050,Schistosomicides,            0505050  Schistosomicides,05,0505,050505,0505050
+3,Paragraph,050506,Filaricides,        050506  Filaricides,05,0505,050506,
+4,Subparagraph,0505060,Filaricides,            0505060  Filaricides,05,0505,050506,0505060
+3,Paragraph,050508,Drugs for strongyloidiasis,        050508  Drugs for strongyloidiasis,05,0505,050508,
+4,Subparagraph,0505080,Drugs for strongyloidiasis,            0505080  Drugs for strongyloidiasis,05,0505,050508,0505080
+1,Chapter,06,Endocrine System,06  Endocrine System,06,,,
+2,Section,0601,Drugs used in diabetes,    0601  Drugs used in diabetes,06,0601,,
+3,Paragraph,060101,Insulin,        060101  Insulin,06,0601,060101,
+4,Subparagraph,0601011,Short-acting insulins,            0601011  Short-acting insulins,06,0601,060101,0601011
+4,Subparagraph,0601012,Intermediate and long-acting insulins,            0601012  Intermediate and long-acting insulins,06,0601,060101,0601012
+3,Paragraph,060102,Antidiabetic drugs,        060102  Antidiabetic drugs,06,0601,060102,
+4,Subparagraph,0601021,Sulfonylureas,            0601021  Sulfonylureas,06,0601,060102,0601021
+4,Subparagraph,0601022,Biguanides,            0601022  Biguanides,06,0601,060102,0601022
+4,Subparagraph,0601023,Other antidiabetic drugs,            0601023  Other antidiabetic drugs,06,0601,060102,0601023
+3,Paragraph,060104,Treatment of hypoglycaemia,        060104  Treatment of hypoglycaemia,06,0601,060104,
+4,Subparagraph,0601040,Treatment of hypoglycaemia,            0601040  Treatment of hypoglycaemia,06,0601,060104,0601040
+3,Paragraph,060106,Diabetic diagnostic and monitoring agents,        060106  Diabetic diagnostic and monitoring agents,06,0601,060106,
+4,Subparagraph,0601060,Diabetic diagnostic and monitoring agents,            0601060  Diabetic diagnostic and monitoring agents,06,0601,060106,0601060
+2,Section,0602,Thyroid and antithyroid drugs,    0602  Thyroid and antithyroid drugs,06,0602,,
+3,Paragraph,060201,Thyroid hormones,        060201  Thyroid hormones,06,0602,060201,
+4,Subparagraph,0602010,Thyroid hormones,            0602010  Thyroid hormones,06,0602,060201,0602010
+3,Paragraph,060202,Antithyroid drugs,        060202  Antithyroid drugs,06,0602,060202,
+4,Subparagraph,0602020,Antithyroid drugs,            0602020  Antithyroid drugs,06,0602,060202,0602020
+2,Section,0603,Corticosteroids (endocrine),    0603  Corticosteroids (endocrine),06,0603,,
+3,Paragraph,060301,Replacement therapy,        060301  Replacement therapy,06,0603,060301,
+4,Subparagraph,0603010,Replacement therapy,            0603010  Replacement therapy,06,0603,060301,0603010
+3,Paragraph,060302,Glucocorticoid therapy,        060302  Glucocorticoid therapy,06,0603,060302,
+4,Subparagraph,0603020,Use of corticosteroids,            0603020  Use of corticosteroids,06,0603,060302,0603020
+2,Section,0604,Sex Hormones,    0604  Sex Hormones,06,0604,,
+3,Paragraph,060401,Female sex hormones and their modulators,        060401  Female sex hormones and their modulators,06,0604,060401,
+4,Subparagraph,0604011,Oestrogens and Hormone Replacement Therapy,            0604011  Oestrogens and Hormone Replacement Therapy,06,0604,060401,0604011
+4,Subparagraph,0604012,Progestogens and progesterone receptor modulators,            0604012  Progestogens and progesterone receptor modulators,06,0604,060401,0604012
+3,Paragraph,060402,Male sex hormones and antagonists,        060402  Male sex hormones and antagonists,06,0604,060402,
+4,Subparagraph,0604020,Male sex hormones and antagonists,            0604020  Male sex hormones and antagonists,06,0604,060402,0604020
+3,Paragraph,060403,Anabolic steroids,        060403  Anabolic steroids,06,0604,060403,
+4,Subparagraph,0604030,Anabolic steroids,            0604030  Anabolic steroids,06,0604,060403,0604030
+2,Section,0605,"Hypothalamic and pituitary hormones and anti, oestrogens","    0605  Hypothalamic and pituitary hormones and anti, oestrogens",06,0605,,
+3,Paragraph,060501,Hypothalamic & anterior pituitary hormone & antioestrogens,        060501  Hypothalamic & anterior pituitary hormone & antioestrogens,06,0605,060501,
+4,Subparagraph,0605010,Hypothalamic & anterior pituitary hormone & antioestrogens,            0605010  Hypothalamic & anterior pituitary hormone & antioestrogens,06,0605,060501,0605010
+3,Paragraph,060502,Posterior pituitary hormones and antagonists,        060502  Posterior pituitary hormones and antagonists,06,0605,060502,
+4,Subparagraph,0605020,Posterior pituitary hormones and antagonists,            0605020  Posterior pituitary hormones and antagonists,06,0605,060502,0605020
+2,Section,0606,Drugs affecting bone metabolism,    0606  Drugs affecting bone metabolism,06,0606,,
+3,Paragraph,060601,Calcitonin and parathyroid hormone,        060601  Calcitonin and parathyroid hormone,06,0606,060601,
+4,Subparagraph,0606010,Calcitonin and parathyroid hormone,            0606010  Calcitonin and parathyroid hormone,06,0606,060601,0606010
+3,Paragraph,060602,Bisphosphonates and other drugs,        060602  Bisphosphonates and other drugs,06,0606,060602,
+4,Subparagraph,0606020,Bisphosphonates and other drugs,            0606020  Bisphosphonates and other drugs,06,0606,060602,0606020
+2,Section,0607,Other endocrine drugs,    0607  Other endocrine drugs,06,0607,,
+3,Paragraph,060701,Bromocriptine and other dopaminergic drugs,        060701  Bromocriptine and other dopaminergic drugs,06,0607,060701,
+4,Subparagraph,0607010,Bromocriptine and other dopaminergic drugs,            0607010  Bromocriptine and other dopaminergic drugs,06,0607,060701,0607010
+3,Paragraph,060702,Drugs affecting gonadotrophins,        060702  Drugs affecting gonadotrophins,06,0607,060702,
+4,Subparagraph,0607020,Drugs affecting gonadotrophins,            0607020  Drugs affecting gonadotrophins,06,0607,060702,0607020
+3,Paragraph,060703,Metyrapone,        060703  Metyrapone,06,0607,060703,
+4,Subparagraph,0607030,Metyrapone,            0607030  Metyrapone,06,0607,060703,0607030
+3,Paragraph,060704,Somatomedins,        060704  Somatomedins,06,0607,060704,
+4,Subparagraph,0607040,Somatomedins,            0607040  Somatomedins,06,0607,060704,0607040
+3,Paragraph,060705,Metreleptin,        060705  Metreleptin,06,0607,060705,
+4,Subparagraph,0607050,Metreleptin,            0607050  Metreleptin,06,0607,060705,0607050
+1,Chapter,07,"Obstetrics, Gynaecology and Urinary-Tract Disorders","07  Obstetrics, Gynaecology and Urinary-Tract Disorders",07,,,
+2,Section,0701,Drugs used in obstetrics,    0701  Drugs used in obstetrics,07,0701,,
+3,Paragraph,070101,Prostaglandins and oxytocics,        070101  Prostaglandins and oxytocics,07,0701,070101,
+4,Subparagraph,0701010,Prostaglandins and oxytocics,            0701010  Prostaglandins and oxytocics,07,0701,070101,0701010
+4,Subparagraph,0701011,Drugs affecting the ductus arteriosus,            0701011  Drugs affecting the ductus arteriosus,07,0701,070101,0701011
+3,Paragraph,070102,Mifepristone,        070102  Mifepristone,07,0701,070102,
+4,Subparagraph,0701020,Mifepristone,            0701020  Mifepristone,07,0701,070102,0701020
+4,Subparagraph,0701021,Mifepristone and misoprostol,            0701021  Mifepristone and misoprostol,07,0701,070102,0701021
+3,Paragraph,070103,Myometrial relaxants,        070103  Myometrial relaxants,07,0701,070103,
+4,Subparagraph,0701030,Myometrial relaxants,            0701030  Myometrial relaxants,07,0701,070103,0701030
+2,Section,0702,Treatment of vaginal and vulval conditions,    0702  Treatment of vaginal and vulval conditions,07,0702,,
+3,Paragraph,070201,Preparations for vaginal and vulval changes,        070201  Preparations for vaginal and vulval changes,07,0702,070201,
+4,Subparagraph,0702010,Preparations for vaginal/vulval changes,            0702010  Preparations for vaginal/vulval changes,07,0702,070201,0702010
+3,Paragraph,070202,Vaginal and vulval infections,        070202  Vaginal and vulval infections,07,0702,070202,
+4,Subparagraph,0702020,Vaginal and vulval infections,            0702020  Vaginal and vulval infections,07,0702,070202,0702020
+2,Section,0703,Contraceptives,    0703  Contraceptives,07,0703,,
+3,Paragraph,070301,Combined hormonal contraceptives and systems,        070301  Combined hormonal contraceptives and systems,07,0703,070301,
+4,Subparagraph,0703010,Combined hormonal contraceptives,            0703010  Combined hormonal contraceptives,07,0703,070301,0703010
+4,Subparagraph,0703011,Combined hormonal systems,            0703011  Combined hormonal systems,07,0703,070301,0703011
+3,Paragraph,070302,Progestogen-only contraceptives,        070302  Progestogen-only contraceptives,07,0703,070302,
+4,Subparagraph,0703021,Oral progestogen-only contraceptives,            0703021  Oral progestogen-only contraceptives,07,0703,070302,0703021
+4,Subparagraph,0703022,Parenteral progestogen-only contraceptives,            0703022  Parenteral progestogen-only contraceptives,07,0703,070302,0703022
+4,Subparagraph,0703023,Intra-uterine progestogen-only device,            0703023  Intra-uterine progestogen-only device,07,0703,070302,0703023
+3,Paragraph,070303,Spermicidal contraceptives,        070303  Spermicidal contraceptives,07,0703,070303,
+4,Subparagraph,0703030,Spermicidal contraceptives,            0703030  Spermicidal contraceptives,07,0703,070303,0703030
+3,Paragraph,070305,Emergency contraception,        070305  Emergency contraception,07,0703,070305,
+4,Subparagraph,0703050,Emergency contraception,            0703050  Emergency contraception,07,0703,070305,0703050
+2,Section,0704,Drugs for genito-urinary disorders,    0704  Drugs for genito-urinary disorders,07,0704,,
+3,Paragraph,070401,Drugs for urinary retention,        070401  Drugs for urinary retention,07,0704,070401,
+4,Subparagraph,0704010,Drugs for urinary retention,            0704010  Drugs for urinary retention,07,0704,070401,0704010
+3,Paragraph,070402,Drugs for urinary frequency enuresis and incontinence,        070402  Drugs for urinary frequency enuresis and incontinence,07,0704,070402,
+4,Subparagraph,0704020,Drugs for urinary frequency enuresis and incontinence,            0704020  Drugs for urinary frequency enuresis and incontinence,07,0704,070402,0704020
+3,Paragraph,070403,Drugs used in urological pain,        070403  Drugs used in urological pain,07,0704,070403,
+4,Subparagraph,0704030,Drugs used in urological pain,            0704030  Drugs used in urological pain,07,0704,070403,0704030
+3,Paragraph,070404,Bladder instillations and urological surgery,        070404  Bladder instillations and urological surgery,07,0704,070404,
+4,Subparagraph,0704040,Bladder instillations/urological surgery,            0704040  Bladder instillations/urological surgery,07,0704,070404,0704040
+3,Paragraph,070405,Drugs for erectile dysfunction,        070405  Drugs for erectile dysfunction,07,0704,070405,
+4,Subparagraph,0704050,Drugs for erectile dysfunction,            0704050  Drugs for erectile dysfunction,07,0704,070405,0704050
+3,Paragraph,070406,Drugs for premature ejaculation,        070406  Drugs for premature ejaculation,07,0704,070406,
+4,Subparagraph,0704060,Drugs for premature ejaculation,            0704060  Drugs for premature ejaculation,07,0704,070406,0704060
+2,Section,0705,Other drugs for gynaecological conditions,    0705  Other drugs for gynaecological conditions,07,0705,,
+3,Paragraph,070501,Other drugs for gynaecological conditions,        070501  Other drugs for gynaecological conditions,07,0705,070501,
+4,Subparagraph,0705010,Other drugs for gynaecological conditions,            0705010  Other drugs for gynaecological conditions,07,0705,070501,0705010
+1,Chapter,08,Malignant Disease and Immunosuppression,08  Malignant Disease and Immunosuppression,08,,,
+2,Section,0801,Cytotoxic drugs,    0801  Cytotoxic drugs,08,0801,,
+3,Paragraph,080100,Drugs for cytotoxic-induced side-effects,        080100  Drugs for cytotoxic-induced side-effects,08,0801,080100,
+4,Subparagraph,0801000,Drugs for cytotoxic-induced side-effects,            0801000  Drugs for cytotoxic-induced side-effects,08,0801,080100,0801000
+3,Paragraph,080101,Alkylating drugs,        080101  Alkylating drugs,08,0801,080101,
+4,Subparagraph,0801010,Alkylating drugs,            0801010  Alkylating drugs,08,0801,080101,0801010
+3,Paragraph,080102,Anthracyclines and cytotoxic antibiotics,        080102  Anthracyclines and cytotoxic antibiotics,08,0801,080102,
+4,Subparagraph,0801020,Anthracyclines and cytotoxic antibiotics,            0801020  Anthracyclines and cytotoxic antibiotics,08,0801,080102,0801020
+3,Paragraph,080103,Antimetabolites,        080103  Antimetabolites,08,0801,080103,
+4,Subparagraph,0801030,Antimetabolites,            0801030  Antimetabolites,08,0801,080103,0801030
+3,Paragraph,080104,Vinca alkaloids and etoposide,        080104  Vinca alkaloids and etoposide,08,0801,080104,
+4,Subparagraph,0801040,Vinca alkaloids and etoposide,            0801040  Vinca alkaloids and etoposide,08,0801,080104,0801040
+3,Paragraph,080105,Other antineoplastic drugs,        080105  Other antineoplastic drugs,08,0801,080105,
+4,Subparagraph,0801050,Other antineoplastic drugs,            0801050  Other antineoplastic drugs,08,0801,080105,0801050
+2,Section,0802,Drugs affecting the immune response,    0802  Drugs affecting the immune response,08,0802,,
+3,Paragraph,080201,Antiproliferative immunosuppressants,        080201  Antiproliferative immunosuppressants,08,0802,080201,
+4,Subparagraph,0802010,Antiproliferative immunosuppressants,            0802010  Antiproliferative immunosuppressants,08,0802,080201,0802010
+3,Paragraph,080202,Corticosteroids and other immunosuppressants,        080202  Corticosteroids and other immunosuppressants,08,0802,080202,
+4,Subparagraph,0802020,Corticosteroids and other immunosuppressants,            0802020  Corticosteroids and other immunosuppressants,08,0802,080202,0802020
+3,Paragraph,080203,Anti-lymphocyte monoclonal antibodies,        080203  Anti-lymphocyte monoclonal antibodies,08,0802,080203,
+4,Subparagraph,0802030,Anti-lymphocyte monoclonal antibodies,            0802030  Anti-lymphocyte monoclonal antibodies,08,0802,080203,0802030
+3,Paragraph,080204,Other immunomodulating drugs,        080204  Other immunomodulating drugs,08,0802,080204,
+4,Subparagraph,0802040,Other immunomodulating drugs,            0802040  Other immunomodulating drugs,08,0802,080204,0802040
+2,Section,0803,Sex hormones and hormone antagonists in malignant disease,    0803  Sex hormones and hormone antagonists in malignant disease,08,0803,,
+3,Paragraph,080301,Oestrogens,        080301  Oestrogens,08,0803,080301,
+4,Subparagraph,0803010,Oestrogens,            0803010  Oestrogens,08,0803,080301,0803010
+3,Paragraph,080302,Progestogens,        080302  Progestogens,08,0803,080302,
+4,Subparagraph,0803020,Progestogens,            0803020  Progestogens,08,0803,080302,0803020
+3,Paragraph,080303,Androgens,        080303  Androgens,08,0803,080303,
+4,Subparagraph,0803030,Androgens,            0803030  Androgens,08,0803,080303,0803030
+3,Paragraph,080304,Hormone antagonists,        080304  Hormone antagonists,08,0803,080304,
+4,Subparagraph,0803041,Breast cancer,            0803041  Breast cancer,08,0803,080304,0803041
+4,Subparagraph,0803042,Prostate cancer and gonadorelin analogues,            0803042  Prostate cancer and gonadorelin analogues,08,0803,080304,0803042
+4,Subparagraph,0803043,Somatostatin analogues,            0803043  Somatostatin analogues,08,0803,080304,0803043
+1,Chapter,09,Nutrition and Blood,09  Nutrition and Blood,09,,,
+2,Section,0901,Anaemias and haematological disorders,    0901  Anaemias and haematological disorders,09,0901,,
+3,Paragraph,090101,Iron-deficiency anaemias,        090101  Iron-deficiency anaemias,09,0901,090101,
+4,Subparagraph,0901011,Oral iron,            0901011  Oral iron,09,0901,090101,0901011
+4,Subparagraph,0901012,Parenteral iron,            0901012  Parenteral iron,09,0901,090101,0901012
+3,Paragraph,090102,Drugs used in megaloblastic anaemias,        090102  Drugs used in megaloblastic anaemias,09,0901,090102,
+4,Subparagraph,0901020,Drugs used in megaloblastic anaemias,            0901020  Drugs used in megaloblastic anaemias,09,0901,090102,0901020
+3,Paragraph,090103,"Hypoplastic,haemolytic and renal anaemias","        090103  Hypoplastic,haemolytic and renal anaemias",09,0901,090103,
+4,Subparagraph,0901030,Hypoplastic/haemolytic and renal anaemias,            0901030  Hypoplastic/haemolytic and renal anaemias,09,0901,090103,0901030
+3,Paragraph,090104,Drugs used in platelet disorders,        090104  Drugs used in platelet disorders,09,0901,090104,
+4,Subparagraph,0901040,Drugs used in platelet disorders,            0901040  Drugs used in platelet disorders,09,0901,090104,0901040
+3,Paragraph,090106,Drugs used in neutropenia,        090106  Drugs used in neutropenia,09,0901,090106,
+4,Subparagraph,0901060,Drugs used in neutropenia,            0901060  Drugs used in neutropenia,09,0901,090106,0901060
+3,Paragraph,090107,Drugs used to mobilise stem cells,        090107  Drugs used to mobilise stem cells,09,0901,090107,
+4,Subparagraph,0901070,Drugs used to mobilise stem cells,            0901070  Drugs used to mobilise stem cells,09,0901,090107,0901070
+3,Paragraph,090108,Drugs used in hereditary angioedema,        090108  Drugs used in hereditary angioedema,09,0901,090108,
+4,Subparagraph,0901080,Drugs used in hereditary angioedema,            0901080  Drugs used in hereditary angioedema,09,0901,090108,0901080
+2,Section,0902,Fluids and electrolytes,    0902  Fluids and electrolytes,09,0902,,
+3,Paragraph,090201,Oral preparation for fluid and electrolyte imbalance,        090201  Oral preparation for fluid and electrolyte imbalance,09,0902,090201,
+4,Subparagraph,0902011,Oral potassium,            0902011  Oral potassium,09,0902,090201,0902011
+4,Subparagraph,0902012,Oral sodium and water,            0902012  Oral sodium and water,09,0902,090201,0902012
+4,Subparagraph,0902013,Oral bicarbonate,            0902013  Oral bicarbonate,09,0902,090201,0902013
+3,Paragraph,090202,Parent prepn for fluid and electrolyte imb,        090202  Parent prepn for fluid and electrolyte imb,09,0902,090202,
+4,Subparagraph,0902021,Electrolytes and water,            0902021  Electrolytes and water,09,0902,090202,0902021
+4,Subparagraph,0902022,Plasma and plasma substitutes,            0902022  Plasma and plasma substitutes,09,0902,090202,0902022
+2,Section,0903,Intravenous nutrition,    0903  Intravenous nutrition,09,0903,,
+3,Paragraph,090300,Intravenous nutrition,        090300  Intravenous nutrition,09,0903,090300,
+4,Subparagraph,0903000,Intravenous nutrition,            0903000  Intravenous nutrition,09,0903,090300,0903000
+2,Section,0904,Oral nutrition (OLD - DO NOT USE),    0904  Oral nutrition (OLD - DO NOT USE),09,0904,,
+3,Paragraph,090401,Foods for special diets,        090401  Foods for special diets,09,0904,090401,
+4,Subparagraph,0904010,Foods for special diets,            0904010  Foods for special diets,09,0904,090401,0904010
+3,Paragraph,090402,Enteral nutrition,        090402  Enteral nutrition,09,0904,090402,
+4,Subparagraph,0904020,Enteral nutrition,            0904020  Enteral nutrition,09,0904,090402,0904020
+2,Section,0905,Minerals,    0905  Minerals,09,0905,,
+3,Paragraph,090501,Calcium and magnesium,        090501  Calcium and magnesium,09,0905,090501,
+4,Subparagraph,0905011,Calcium supplements,            0905011  Calcium supplements,09,0905,090501,0905011
+4,Subparagraph,0905012,Hypercalcaemia,            0905012  Hypercalcaemia,09,0905,090501,0905012
+4,Subparagraph,0905013,Magnesium,            0905013  Magnesium,09,0905,090501,0905013
+3,Paragraph,090502,Phosphorus,        090502  Phosphorus,09,0905,090502,
+4,Subparagraph,0905021,Phosphate supplements,            0905021  Phosphate supplements,09,0905,090502,0905021
+4,Subparagraph,0905022,Phosphate binding agents,            0905022  Phosphate binding agents,09,0905,090502,0905022
+3,Paragraph,090503,Fluoride,        090503  Fluoride,09,0905,090503,
+4,Subparagraph,0905030,Fluoride,            0905030  Fluoride,09,0905,090503,0905030
+3,Paragraph,090504,Zinc and other minerals,        090504  Zinc and other minerals,09,0905,090504,
+4,Subparagraph,0905041,Zinc,            0905041  Zinc,09,0905,090504,0905041
+4,Subparagraph,0905042,Chromium,            0905042  Chromium,09,0905,090504,0905042
+4,Subparagraph,0905044,Kelp,            0905044  Kelp,09,0905,090504,0905044
+4,Subparagraph,0905047,Selenium,            0905047  Selenium,09,0905,090504,0905047
+4,Subparagraph,0905048,Other mineral formulations,            0905048  Other mineral formulations,09,0905,090504,0905048
+3,Paragraph,090505,Selenium,        090505  Selenium,09,0905,090505,
+4,Subparagraph,0905050,Selenium,            0905050  Selenium,09,0905,090505,0905050
+2,Section,0906,Vitamins,    0906  Vitamins,09,0906,,
+3,Paragraph,090601,Vitamin A,        090601  Vitamin A,09,0906,090601,
+4,Subparagraph,0906011,Vitamin A,            0906011  Vitamin A,09,0906,090601,0906011
+4,Subparagraph,0906012,Betacarotene,            0906012  Betacarotene,09,0906,090601,0906012
+3,Paragraph,090602,Vitamin B group,        090602  Vitamin B group,09,0906,090602,
+4,Subparagraph,0906022,Nicotinamide (B3),            0906022  Nicotinamide (B3),09,0906,090602,0906022
+4,Subparagraph,0906023,Pantothenic acid (Calcium Pantothenate),            0906023  Pantothenic acid (Calcium Pantothenate),09,0906,090602,0906023
+4,Subparagraph,0906024,Pyridoxine hydrochloride (B6),            0906024  Pyridoxine hydrochloride (B6),09,0906,090602,0906024
+4,Subparagraph,0906025,Riboflavine (B2),            0906025  Riboflavine (B2),09,0906,090602,0906025
+4,Subparagraph,0906026,Thiamine hydrochloride (B1),            0906026  Thiamine hydrochloride (B1),09,0906,090602,0906026
+4,Subparagraph,0906027,Vitamin B compound,            0906027  Vitamin B compound,09,0906,090602,0906027
+4,Subparagraph,0906028,Other vitamin B preparations,            0906028  Other vitamin B preparations,09,0906,090602,0906028
+3,Paragraph,090603,Vitamin C,        090603  Vitamin C,09,0906,090603,
+4,Subparagraph,0906031,Vitamin C (ascorbic acid),            0906031  Vitamin C (ascorbic acid),09,0906,090603,0906031
+4,Subparagraph,0906033,Other vitamin C preparations,            0906033  Other vitamin C preparations,09,0906,090603,0906033
+3,Paragraph,090604,Vitamin D,        090604  Vitamin D,09,0906,090604,
+4,Subparagraph,0906040,Vitamin D,            0906040  Vitamin D,09,0906,090604,0906040
+4,Subparagraph,0906048,Other vitamin D preparations,            0906048  Other vitamin D preparations,09,0906,090604,0906048
+3,Paragraph,090605,Vitamin E,        090605  Vitamin E,09,0906,090605,
+4,Subparagraph,0906050,Vitamin E,            0906050  Vitamin E,09,0906,090605,0906050
+3,Paragraph,090606,Vitamin K,        090606  Vitamin K,09,0906,090606,
+4,Subparagraph,0906060,Vitamin K,            0906060  Vitamin K,09,0906,090606,0906060
+3,Paragraph,090607,Multivitamin preparations,        090607  Multivitamin preparations,09,0906,090607,
+4,Subparagraph,0906070,Multivitamin preparations,            0906070  Multivitamin preparations,09,0906,090607,0906070
+2,Section,0907,Bitters and tonics,    0907  Bitters and tonics,09,0907,,
+3,Paragraph,090700,Bitters and tonics,        090700  Bitters and tonics,09,0907,090700,
+4,Subparagraph,0907000,Bitters and tonics,            0907000  Bitters and tonics,09,0907,090700,0907000
+2,Section,0908,Metabolic disorders,    0908  Metabolic disorders,09,0908,,
+3,Paragraph,090801,Drugs used in metabolic disorders,        090801  Drugs used in metabolic disorders,09,0908,090801,
+4,Subparagraph,0908010,Drugs used in metabolic disorders,            0908010  Drugs used in metabolic disorders,09,0908,090801,0908010
+3,Paragraph,090802,Acute porphyrias,        090802  Acute porphyrias,09,0908,090802,
+4,Subparagraph,0908020,Acute porphyrias,            0908020  Acute porphyrias,09,0908,090802,0908020
+2,Section,0909,Foods,    0909  Foods,09,0909,,
+3,Paragraph,090900,Foods,        090900  Foods,09,0909,090900,
+4,Subparagraph,0909000,Foods,            0909000  Foods,09,0909,090900,0909000
+2,Section,0910,Compound vitamin and mineral formulations,    0910  Compound vitamin and mineral formulations,09,0910,,
+3,Paragraph,091000,Compound vitamin and mineral formulations,        091000  Compound vitamin and mineral formulations,09,0910,091000,
+4,Subparagraph,0910000,Compound vitamin and mineral formulations,            0910000  Compound vitamin and mineral formulations,09,0910,091000,0910000
+2,Section,0911,Health supplements,    0911  Health supplements,09,0911,,
+3,Paragraph,091101,Amino acids and nutritional agents,        091101  Amino acids and nutritional agents,09,0911,091101,
+4,Subparagraph,0911010,Amino acids and nutritional agents,            0911010  Amino acids and nutritional agents,09,0911,091101,0911010
+3,Paragraph,091102,Enzymes,        091102  Enzymes,09,0911,091102,
+4,Subparagraph,0911020,Enzymes,            0911020  Enzymes,09,0911,091102,0911020
+3,Paragraph,091104,Digestive aids,        091104  Digestive aids,09,0911,091104,
+4,Subparagraph,0911040,Digestive aids,            0911040  Digestive aids,09,0911,091104,0911040
+2,Section,0912,Other health supplements,    0912  Other health supplements,09,0912,,
+3,Paragraph,091200,Other health supplements,        091200  Other health supplements,09,0912,091200,
+4,Subparagraph,0912000,Other health supplements,            0912000  Other health supplements,09,0912,091200,0912000
+2,Section,0913,Oral nutrition,    0913  Oral nutrition,09,0913,,
+3,Paragraph,091301,ONS - Standard,        091301  ONS - Standard,09,0913,091301,
+4,Subparagraph,0913011,Unable to meet nutritional needs using food alone (091301),            0913011  Unable to meet nutritional needs using food alone (091301),09,0913,091301,0913011
+3,Paragraph,091302,ONS - Standard (paed),        091302  ONS - Standard (paed),09,0913,091302,
+4,Subparagraph,0913021,Unable to meet nutritional needs using food alone (091302),            0913021  Unable to meet nutritional needs using food alone (091302),09,0913,091302,0913021
+3,Paragraph,091303,ONS - Cancer specific,        091303  ONS - Cancer specific,09,0913,091303,
+4,Subparagraph,0913031,UtM nutritional needs using food alone + cancer (091303),            0913031  UtM nutritional needs using food alone + cancer (091303),09,0913,091303,0913031
+3,Paragraph,091305,ONS - Dysphagia specific,        091305  ONS - Dysphagia specific,09,0913,091305,
+4,Subparagraph,0913051,UtM nutritional needs using food alone+dysphagia (091305),            0913051  UtM nutritional needs using food alone+dysphagia (091305),09,0913,091305,0913051
+3,Paragraph,091306,ONS - Impaired GI function specific,        091306  ONS - Impaired GI function specific,09,0913,091306,
+4,Subparagraph,0913061,UtM nutrit needs using food alone+imp GI func/malab (091306),            0913061  UtM nutrit needs using food alone+imp GI func/malab (091306),09,0913,091306,0913061
+4,Subparagraph,0913062,Induction of clinical remission in Crohns disease (091306),            0913062  Induction of clinical remission in Crohns disease (091306),09,0913,091306,0913062
+3,Paragraph,091308,ONS - Renal failure specific,        091308  ONS - Renal failure specific,09,0913,091308,
+4,Subparagraph,0913081,UtM nutrit needs using food alone + renal failure (091308),            0913081  UtM nutrit needs using food alone + renal failure (091308),09,0913,091308,0913081
+3,Paragraph,091309,ONS - Condition specific (paed),        091309  ONS - Condition specific (paed),09,0913,091309,
+4,Subparagraph,0913091,UtM nutrit needs using food alone+imp GI func/malab (091309),            0913091  UtM nutrit needs using food alone+imp GI func/malab (091309),09,0913,091309,0913091
+4,Subparagraph,0913092,UtM nutrit need ufa+ r/f+peritoneal rapid o/nt dialy(091309),            0913092  UtM nutrit need ufa+ r/f+peritoneal rapid o/nt dialy(091309),09,0913,091309,0913092
+4,Subparagraph,0913093,UtM nutrit needs using food alone + liver failure (091309),            0913093  UtM nutrit needs using food alone + liver failure (091309),09,0913,091309,0913093
+4,Subparagraph,0913094,UtM nutrit needs using food alone + renal failure (091309),            0913094  UtM nutrit needs using food alone + renal failure (091309),09,0913,091309,0913094
+3,Paragraph,091310,Infant formula - Condition specific,        091310  Infant formula - Condition specific,09,0913,091310,
+4,Subparagraph,0913101,Cows milk protein allergy (091310),            0913101  Cows milk protein allergy (091310),09,0913,091310,0913101
+4,Subparagraph,0913102,Cows milk protein allergy + impaired GI func/malab (091310),            0913102  Cows milk protein allergy + impaired GI func/malab (091310),09,0913,091310,0913102
+4,Subparagraph,0913103,Cows milk p/aller+impaired GI func/malab+f/growth (091310),            0913103  Cows milk p/aller+impaired GI func/malab+f/growth (091310),09,0913,091310,0913103
+4,Subparagraph,0913104,Faltering growth (091310),            0913104  Faltering growth (091310),09,0913,091310,0913104
+4,Subparagraph,0913105,Lactose intolerance (091310),            0913105  Lactose intolerance (091310),09,0913,091310,0913105
+4,Subparagraph,0913107,Severe cows milk p/aller or multiple food allergies (091310),            0913107  Severe cows milk p/aller or multiple food allergies (091310),09,0913,091310,0913107
+4,Subparagraph,0913108,Significant reflux (091310),            0913108  Significant reflux (091310),09,0913,091310,0913108
+4,Subparagraph,0913109,Disorders of calcium metabolism (091310),            0913109  Disorders of calcium metabolism (091310),09,0913,091310,0913109
+3,Paragraph,091311,Infant formula - Premature,        091311  Infant formula - Premature,09,0913,091311,
+4,Subparagraph,0913111,Infants born <34 w/gest+weight <2kg + not breastfed (091311),            0913111  Infants born <34 w/gest+weight <2kg + not breastfed (091311),09,0913,091311,0913111
+3,Paragraph,091312,Infant formula - Additive,        091312  Infant formula - Additive,09,0913,091312,
+4,Subparagraph,0913121,Lactose intolerance (091312),            0913121  Lactose intolerance (091312),09,0913,091312,0913121
+3,Paragraph,091313,Infant follow on formula - Condition specific,        091313  Infant follow on formula - Condition specific,09,0913,091313,
+4,Subparagraph,0913131,Cows milk protein allergy + impaired GI func/malab (091313),            0913131  Cows milk protein allergy + impaired GI func/malab (091313),09,0913,091313,0913131
+4,Subparagraph,0913132,Cows milk protein allergy (091313),            0913132  Cows milk protein allergy (091313),09,0913,091313,0913132
+3,Paragraph,091314,Fortifier - Energy and protein,        091314  Fortifier - Energy and protein,09,0913,091314,
+4,Subparagraph,0913141,Additional energy & protein requirement (091314),            0913141  Additional energy & protein requirement (091314),09,0913,091314,0913141
+4,Subparagraph,0913142,Additional energy requirement (091314),            0913142  Additional energy requirement (091314),09,0913,091314,0913142
+3,Paragraph,091315,Fortifier - Fibre,        091315  Fortifier - Fibre,09,0913,091315,
+4,Subparagraph,0913151,Additional fibre requirement (091315),            0913151  Additional fibre requirement (091315),09,0913,091315,0913151
+3,Paragraph,091316,Thickener,        091316  Thickener,09,0913,091316,
+4,Subparagraph,0913161,Dysphagia (091316),            0913161  Dysphagia (091316),09,0913,091316,0913161
+3,Paragraph,091317,Pre-thickened drinks,        091317  Pre-thickened drinks,09,0913,091317,
+4,Subparagraph,0913171,Dysphagia (091317),            0913171  Dysphagia (091317),09,0913,091317,0913171
+3,Paragraph,091318,Ketogenic diet,        091318  Ketogenic diet,09,0913,091318,
+4,Subparagraph,0913181,Intractable epilepsy / GLUT1 deficiency (091318),            0913181  Intractable epilepsy / GLUT1 deficiency (091318),09,0913,091318,0913181
+3,Paragraph,091319,Inherited metabolic disorder - Carbohydrate source,        091319  Inherited metabolic disorder - Carbohydrate source,09,0913,091319,
+4,Subparagraph,0913191,Glucose plus galactose intolerance (091319),            0913191  Glucose plus galactose intolerance (091319),09,0913,091319,0913191
+4,Subparagraph,0913192,Glycogen storage disease (091319),            0913192  Glycogen storage disease (091319),09,0913,091319,0913192
+4,Subparagraph,0913193,Sucrase-isomaltase deficiency (091319),            0913193  Sucrase-isomaltase deficiency (091319),09,0913,091319,0913193
+3,Paragraph,091320,Inherited metabolic disorder - Protein source,        091320  Inherited metabolic disorder - Protein source,09,0913,091320,
+4,Subparagraph,0913201,Homocystinuria (091320),            0913201  Homocystinuria (091320),09,0913,091320,0913201
+4,Subparagraph,0913202,Homocystinuria or hypermethioninaemia (091320),            0913202  Homocystinuria or hypermethioninaemia (091320),09,0913,091320,0913202
+4,Subparagraph,0913203,Methylmalonic or propionic acidaemia (091320),            0913203  Methylmalonic or propionic acidaemia (091320),09,0913,091320,0913203
+4,Subparagraph,0913204,MSUD (091320),            0913204  MSUD (091320),09,0913,091320,0913204
+4,Subparagraph,0913205,PKU (091320),            0913205  PKU (091320),09,0913,091320,0913205
+4,Subparagraph,0913206,Tyrosinaemia (091320),            0913206  Tyrosinaemia (091320),09,0913,091320,0913206
+4,Subparagraph,0913207,Urea cycle disorders (091320),            0913207  Urea cycle disorders (091320),09,0913,091320,0913207
+4,Subparagraph,0913209,Glutaric aciduria Type 1 (091320),            0913209  Glutaric aciduria Type 1 (091320),09,0913,091320,0913209
+3,Paragraph,091321,Inherited metabolic disorder - Macronutrient source,        091321  Inherited metabolic disorder - Macronutrient source,09,0913,091321,
+4,Subparagraph,0913211,Non condition specific energy source (091321),            0913211  Non condition specific energy source (091321),09,0913,091321,0913211
+4,Subparagraph,0913212,Non condition specific fat source (091321),            0913212  Non condition specific fat source (091321),09,0913,091321,0913212
+4,Subparagraph,0913213,Non condition specific protein source (091321),            0913213  Non condition specific protein source (091321),09,0913,091321,0913213
+3,Paragraph,091322,Inherited metabolic disorder - Protein source (paed),        091322  Inherited metabolic disorder - Protein source (paed),09,0913,091322,
+4,Subparagraph,0913221,Glutaric aciduria Type 1 (091322),            0913221  Glutaric aciduria Type 1 (091322),09,0913,091322,0913221
+4,Subparagraph,0913222,Homocystinuria (091322),            0913222  Homocystinuria (091322),09,0913,091322,0913222
+4,Subparagraph,0913223,Isovaleric acidaemia (091322),            0913223  Isovaleric acidaemia (091322),09,0913,091322,0913223
+4,Subparagraph,0913224,Methylmalonic or propionic acidaemia (091322),            0913224  Methylmalonic or propionic acidaemia (091322),09,0913,091322,0913224
+4,Subparagraph,0913225,MSUD (091322),            0913225  MSUD (091322),09,0913,091322,0913225
+4,Subparagraph,0913226,PKU (091322),            0913226  PKU (091322),09,0913,091322,0913226
+4,Subparagraph,0913227,Tyrosinaemia (091322),            0913227  Tyrosinaemia (091322),09,0913,091322,0913227
+3,Paragraph,091323,Inherited metabolic disorder - Protein source (infant),        091323  Inherited metabolic disorder - Protein source (infant),09,0913,091323,
+4,Subparagraph,0913231,Glutaric aciduria Type 1 (091323),            0913231  Glutaric aciduria Type 1 (091323),09,0913,091323,0913231
+4,Subparagraph,0913232,Homocystinuria (091323),            0913232  Homocystinuria (091323),09,0913,091323,0913232
+4,Subparagraph,0913233,Hyperlisinaemia (091323),            0913233  Hyperlisinaemia (091323),09,0913,091323,0913233
+4,Subparagraph,0913234,Isovaleric acidaemia (091323),            0913234  Isovaleric acidaemia (091323),09,0913,091323,0913234
+4,Subparagraph,0913235,Methylmalonic or propionic acidaemia (091323),            0913235  Methylmalonic or propionic acidaemia (091323),09,0913,091323,0913235
+4,Subparagraph,0913236,MSUD (091323),            0913236  MSUD (091323),09,0913,091323,0913236
+4,Subparagraph,0913237,PKU (091323),            0913237  PKU (091323),09,0913,091323,0913237
+4,Subparagraph,0913238,Tyrosinaemia (091323),            0913238  Tyrosinaemia (091323),09,0913,091323,0913238
+3,Paragraph,091324,Inherited metabolic disorder - Carbohydrate source (infant),        091324  Inherited metabolic disorder - Carbohydrate source (infant),09,0913,091324,
+4,Subparagraph,0913242,Glucose plus galactose intolerance (091324),            0913242  Glucose plus galactose intolerance (091324),09,0913,091324,0913242
+3,Paragraph,091325,Inherited metabolic disorder - Fat source (infant),        091325  Inherited metabolic disorder - Fat source (infant),09,0913,091325,
+4,Subparagraph,0913251,Lipid metabolism disorders (091325),            0913251  Lipid metabolism disorders (091325),09,0913,091325,0913251
+3,Paragraph,091326,Food - Low protein,        091326  Food - Low protein,09,0913,091326,
+4,Subparagraph,0913261,Inherited metabolic disorder (protein) (091326),            0913261  Inherited metabolic disorder (protein) (091326),09,0913,091326,0913261
+3,Paragraph,091327,Food - Gluten free,        091327  Food - Gluten free,09,0913,091327,
+4,Subparagraph,0913271,Coeliac disease or dermatitis herpetiformis (091327),            0913271  Coeliac disease or dermatitis herpetiformis (091327),09,0913,091327,0913271
+3,Paragraph,091328,Vit & min supplement - Condition specific,        091328  Vit & min supplement - Condition specific,09,0913,091328,
+4,Subparagraph,0913282,Cystic fibrosis (091328),            0913282  Cystic fibrosis (091328),09,0913,091328,0913282
+4,Subparagraph,0913284,Restrictive therapeutic diet (091328),            0913284  Restrictive therapeutic diet (091328),09,0913,091328,0913284
+3,Paragraph,091329,Vit & min supplement - Condition specific (paed),        091329  Vit & min supplement - Condition specific (paed),09,0913,091329,
+4,Subparagraph,0913291,Restrictive therapeutic diet (091329),            0913291  Restrictive therapeutic diet (091329),09,0913,091329,0913291
+3,Paragraph,091330,Flavour additive,        091330  Flavour additive,09,0913,091330,
+4,Subparagraph,0913301,UtM nutrit need using food + unflav imp GI func SPR (091330),            0913301  UtM nutrit need using food + unflav imp GI func SPR (091330),09,0913,091330,0913301
+4,Subparagraph,0913302,Add for protein SfI metabolic condition (091330),            0913302  Add for protein SfI metabolic condition (091330),09,0913,091330,0913302
+3,Paragraph,091331,Non-ACBS ONS,        091331  Non-ACBS ONS,09,0913,091331,
+4,Subparagraph,0913311,Unable to meet nutritional needs using food alone (091331),            0913311  Unable to meet nutritional needs using food alone (091331),09,0913,091331,0913311
+3,Paragraph,091332,Non-ACBS impaired GI function specific ONS,        091332  Non-ACBS impaired GI function specific ONS,09,0913,091332,
+4,Subparagraph,0913321,Induction of clinical remission in Crohns disease (091332),            0913321  Induction of clinical remission in Crohns disease (091332),09,0913,091332,0913321
+3,Paragraph,091333,Non-ACBS renal failure specific ONS,        091333  Non-ACBS renal failure specific ONS,09,0913,091333,
+4,Subparagraph,0913331,UtM nutrit needs using food alone + renal failure (091333),            0913331  UtM nutrit needs using food alone + renal failure (091333),09,0913,091333,0913331
+3,Paragraph,091334,Non-ACBS condition specific ONS,        091334  Non-ACBS condition specific ONS,09,0913,091334,
+4,Subparagraph,0913341,Preparation for surgery (091334),            0913341  Preparation for surgery (091334),09,0913,091334,0913341
+4,Subparagraph,0913342,Unable to meet nutritional needs using food alone (091334),            0913342  Unable to meet nutritional needs using food alone (091334),09,0913,091334,0913342
+3,Paragraph,091335,Non-ACBS Infant formula - Condition specific,        091335  Non-ACBS Infant formula - Condition specific,09,0913,091335,
+4,Subparagraph,0913351,Cows milk protein allergy (091335),            0913351  Cows milk protein allergy (091335),09,0913,091335,0913351
+4,Subparagraph,0913352,Lactose intolerance (091335),            0913352  Lactose intolerance (091335),09,0913,091335,0913352
+4,Subparagraph,0913353,"Lactose intol, cows milk protein allergy or galact (091335)","            0913353  Lactose intol, cows milk protein allergy or galact (091335)",09,0913,091335,0913353
+4,Subparagraph,0913354,Malabsorption (091335),            0913354  Malabsorption (091335),09,0913,091335,0913354
+4,Subparagraph,0913355,Severe cows milk protein allergy / multiple f/aller (091335),            0913355  Severe cows milk protein allergy / multiple f/aller (091335),09,0913,091335,0913355
+4,Subparagraph,0913356,Significant reflux (091335),            0913356  Significant reflux (091335),09,0913,091335,0913356
+3,Paragraph,091336,Non-ACBS Infant follow on formula - Condition specific,        091336  Non-ACBS Infant follow on formula - Condition specific,09,0913,091336,
+4,Subparagraph,0913361,Severe cows milk protein allergy / multiple f/aller (091336),            0913361  Severe cows milk protein allergy / multiple f/aller (091336),09,0913,091336,0913361
+3,Paragraph,091338,Non-ACBS Infant formula - Premature,        091338  Non-ACBS Infant formula - Premature,09,0913,091338,
+4,Subparagraph,0913381,Infants born at <34 w/gest + weight <2kg + not bfed (091338),            0913381  Infants born at <34 w/gest + weight <2kg + not bfed (091338),09,0913,091338,0913381
+3,Paragraph,091339,Non-ACBS energy and protein fortifier,        091339  Non-ACBS energy and protein fortifier,09,0913,091339,
+4,Subparagraph,0913391,Additional energy & protein requirement (091339),            0913391  Additional energy & protein requirement (091339),09,0913,091339,0913391
+4,Subparagraph,0913392,Additional energy requirement (091339),            0913392  Additional energy requirement (091339),09,0913,091339,0913392
+3,Paragraph,091340,Non-ACBS fibre fortifier,        091340  Non-ACBS fibre fortifier,09,0913,091340,
+4,Subparagraph,0913401,Additional fibre requirement (091340),            0913401  Additional fibre requirement (091340),09,0913,091340,0913401
+3,Paragraph,091341,Non-ACBS thickener,        091341  Non-ACBS thickener,09,0913,091341,
+4,Subparagraph,0913411,Dysphagia (091341),            0913411  Dysphagia (091341),09,0913,091341,0913411
+3,Paragraph,091342,Non-ACBS pre-thickened drinks,        091342  Non-ACBS pre-thickened drinks,09,0913,091342,
+4,Subparagraph,0913421,Dysphagia (091342),            0913421  Dysphagia (091342),09,0913,091342,0913421
+3,Paragraph,091343,Non-ACBS ketogenic diet,        091343  Non-ACBS ketogenic diet,09,0913,091343,
+4,Subparagraph,0913431,Intractable epilepsy / GLUT1 deficiency (091343),            0913431  Intractable epilepsy / GLUT1 deficiency (091343),09,0913,091343,0913431
+3,Paragraph,091344,Non-ACBS macronutrient SfI metabolic condition,        091344  Non-ACBS macronutrient SfI metabolic condition,09,0913,091344,
+4,Subparagraph,0913441,Glucose plus galactose intolerance (091344),            0913441  Glucose plus galactose intolerance (091344),09,0913,091344,0913441
+4,Subparagraph,0913442,Glutaric aciduria Type 1 (091344),            0913442  Glutaric aciduria Type 1 (091344),09,0913,091344,0913442
+4,Subparagraph,0913444,Lipid metabolism disorders (091344),            0913444  Lipid metabolism disorders (091344),09,0913,091344,0913444
+4,Subparagraph,0913445,Non condition specific (091344),            0913445  Non condition specific (091344),09,0913,091344,0913445
+4,Subparagraph,0913446,PKU (091344),            0913446  PKU (091344),09,0913,091344,0913446
+4,Subparagraph,0913447,Sulphite oxidase insufficiency (091344),            0913447  Sulphite oxidase insufficiency (091344),09,0913,091344,0913447
+4,Subparagraph,0913448,Sucrase-isomaltase def OR Glycogen storage disease (091344),            0913448  Sucrase-isomaltase def OR Glycogen storage disease (091344),09,0913,091344,0913448
+4,Subparagraph,0913449,Phosphomannose isomerase deficiency (091344),            0913449  Phosphomannose isomerase deficiency (091344),09,0913,091344,0913449
+3,Paragraph,091345,Non-ACBS low protein food,        091345  Non-ACBS low protein food,09,0913,091345,
+4,Subparagraph,0913451,Inherited metabolic disorder (protein) (091345),            0913451  Inherited metabolic disorder (protein) (091345),09,0913,091345,0913451
+3,Paragraph,091346,Non-ACBS gluten free food,        091346  Non-ACBS gluten free food,09,0913,091346,
+4,Subparagraph,0913461,Coeliac disease or dermatitis hepetiformis (091346),            0913461  Coeliac disease or dermatitis hepetiformis (091346),09,0913,091346,0913461
+3,Paragraph,091347,Non-ACBS condition specific vitamin & mineral supplement,        091347  Non-ACBS condition specific vitamin & mineral supplement,09,0913,091347,
+4,Subparagraph,0913471,Additional requirement for fat soluble vitamins (091347),            0913471  Additional requirement for fat soluble vitamins (091347),09,0913,091347,0913471
+4,Subparagraph,0913472,Age related macular degeneration (091347),            0913472  Age related macular degeneration (091347),09,0913,091347,0913472
+3,Paragraph,091348,Non ACBS oil,        091348  Non ACBS oil,09,0913,091348,
+4,Subparagraph,0913481,Adrenoleukodystrophy or ALD (091348),            0913481  Adrenoleukodystrophy or ALD (091348),09,0913,091348,0913481
+3,Paragraph,091349,Non-ACBS milk replacer,        091349  Non-ACBS milk replacer,09,0913,091349,
+4,Subparagraph,0913491,Personal choice (091349),            0913491  Personal choice (091349),09,0913,091349,0913491
+3,Paragraph,091350,Non-ACBS Infant formula - OTC,        091350  Non-ACBS Infant formula - OTC,09,0913,091350,
+4,Subparagraph,0913501,Personal choice (091350),            0913501  Personal choice (091350),09,0913,091350,0913501
+3,Paragraph,091351,Non-ACBS  Infant follow on formula - OTC,        091351  Non-ACBS  Infant follow on formula - OTC,09,0913,091351,
+4,Subparagraph,0913511,Personal choice (091351),            0913511  Personal choice (091351),09,0913,091351,0913511
+3,Paragraph,091352,Non-ACBS weight loss aid,        091352  Non-ACBS weight loss aid,09,0913,091352,
+4,Subparagraph,0913521,Overweight / obesity (091352),            0913521  Overweight / obesity (091352),09,0913,091352,0913521
+3,Paragraph,091353,Non-ACBS probiotic,        091353  Non-ACBS probiotic,09,0913,091353,
+4,Subparagraph,0913531,Personal choice (091353),            0913531  Personal choice (091353),09,0913,091353,0913531
+3,Paragraph,091354,Non-ACBS glucose for diabetic hypo treatment,        091354  Non-ACBS glucose for diabetic hypo treatment,09,0913,091354,
+4,Subparagraph,0913541,Diabetic hypo (091354),            0913541  Diabetic hypo (091354),09,0913,091354,0913541
+3,Paragraph,091355,Non-ACBS dietary supplement for early alzheimers disease,        091355  Non-ACBS dietary supplement for early alzheimers disease,09,0913,091355,
+4,Subparagraph,0913551,Early alzheimers disease (091355),            0913551  Early alzheimers disease (091355),09,0913,091355,0913551
+3,Paragraph,091357,Non-ACBS macronutrient SfI metabolic condition (infant),        091357  Non-ACBS macronutrient SfI metabolic condition (infant),09,0913,091357,
+4,Subparagraph,0913571,Non ketotic hyperglycinaemia (091357),            0913571  Non ketotic hyperglycinaemia (091357),09,0913,091357,0913571
+4,Subparagraph,0913572,Tyrosinaemia (091357),            0913572  Tyrosinaemia (091357),09,0913,091357,0913572
+3,Paragraph,091358,Non-ACBS ONS - paediatric,        091358  Non-ACBS ONS - paediatric,09,0913,091358,
+4,Subparagraph,0913581,Unable to meet nutritional needs using food alone (091358),            0913581  Unable to meet nutritional needs using food alone (091358),09,0913,091358,0913581
+3,Paragraph,091359,Non-ACBS macronutrient SfI metabolic condition (paed),        091359  Non-ACBS macronutrient SfI metabolic condition (paed),09,0913,091359,
+4,Subparagraph,0913591,"Glucose-galactose malab,pyruv dehyd/def+GLUT-1-def (091359)","            0913591  Glucose-galactose malab,pyruv dehyd/def+GLUT-1-def (091359)",09,0913,091359,0913591
+3,Paragraph,091360,Non-ACBS reduced fat food,        091360  Non-ACBS reduced fat food,09,0913,091360,
+4,Subparagraph,0913601,Personal choice (091360),            0913601  Personal choice (091360),09,0913,091360,0913601
+3,Paragraph,091361,Non-ACBS sugar,        091361  Non-ACBS sugar,09,0913,091361,
+4,Subparagraph,0913611,Personal choice (091361),            0913611  Personal choice (091361),09,0913,091361,0913611
+3,Paragraph,091362,Non-ACBS Inherited metabolic disorder - Protein source,        091362  Non-ACBS Inherited metabolic disorder - Protein source,09,0913,091362,
+4,Subparagraph,0913621,PKU (091362),            0913621  PKU (091362),09,0913,091362,0913621
+4,Subparagraph,0913622,Tyrosinaemia (091362),            0913622  Tyrosinaemia (091362),09,0913,091362,0913622
+3,Paragraph,091363,Non-ACBS ONS - Cancer specific,        091363  Non-ACBS ONS - Cancer specific,09,0913,091363,
+4,Subparagraph,0913631,UtM nutritional needs using food alone + cancer (091363),            0913631  UtM nutritional needs using food alone + cancer (091363),09,0913,091363,0913631
+3,Paragraph,091364,Non-ACBS ONS - COPD specific,        091364  Non-ACBS ONS - COPD specific,09,0913,091364,
+4,Subparagraph,0913641,UtM nutritional needs using food alone + COPD (091364),            0913641  UtM nutritional needs using food alone + COPD (091364),09,0913,091364,0913641
+3,Paragraph,091365,Human milk fortifier - Premature,        091365  Human milk fortifier - Premature,09,0913,091365,
+4,Subparagraph,0913651,Infants born <34 w/gest+weight <1.5kg + breastfed (091365),            0913651  Infants born <34 w/gest+weight <1.5kg + breastfed (091365),09,0913,091365,0913651
+3,Paragraph,091367,Non ACBS ONS - Dysphagia specific,        091367  Non ACBS ONS - Dysphagia specific,09,0913,091367,
+4,Subparagraph,0913671,UtM nutritional needs using food alone+dysphagia (091367),            0913671  UtM nutritional needs using food alone+dysphagia (091367),09,0913,091367,0913671
+3,Paragraph,091368,Non-ACBS Inherited metabolic disorder-Protein source (paed),        091368  Non-ACBS Inherited metabolic disorder-Protein source (paed),09,0913,091368,
+4,Subparagraph,0913681,PKU (091368),            0913681  PKU (091368),09,0913,091368,0913681
+3,Paragraph,091369,Inherited metabolic disorder - Protein source,        091369  Inherited metabolic disorder - Protein source,09,0913,091369,
+4,Subparagraph,0913691,Pyridoxine dependent epilepsy (091369),            0913691  Pyridoxine dependent epilepsy (091369),09,0913,091369,0913691
+3,Paragraph,091370,Non-ACBS Inherited metabolic disorder - protein source (inf),        091370  Non-ACBS Inherited metabolic disorder - protein source (inf),09,0913,091370,
+4,Subparagraph,0913701,Tyrosinaemia,            0913701  Tyrosinaemia,09,0913,091370,0913701
+2,Section,0914,Enteral nutrition,    0914  Enteral nutrition,09,0914,,
+3,Paragraph,091401,Tube feed - Standard,        091401  Tube feed - Standard,09,0914,091401,
+4,Subparagraph,0914011,Feeding tube in situ (091401),            0914011  Feeding tube in situ (091401),09,0914,091401,0914011
+3,Paragraph,091402,Tube feed - Standard (paed),        091402  Tube feed - Standard (paed),09,0914,091402,
+4,Subparagraph,0914021,Feeding tube in situ (091402),            0914021  Feeding tube in situ (091402),09,0914,091402,0914021
+3,Paragraph,091403,Tube feed - Condition specific,        091403  Tube feed - Condition specific,09,0914,091403,
+4,Subparagraph,0914032,Feeding tube in situ + impaired GI function/malab (091403),            0914032  Feeding tube in situ + impaired GI function/malab (091403),09,0914,091403,0914032
+4,Subparagraph,0914033,Feeding tube in situ + non milk based feed required (091403),            0914033  Feeding tube in situ + non milk based feed required (091403),09,0914,091403,0914033
+4,Subparagraph,0914034,Feeding tube in situ  + critically ill (091403),            0914034  Feeding tube in situ  + critically ill (091403),09,0914,091403,0914034
+4,Subparagraph,0914035,Feeding tube in situ  + renal failure (091403),            0914035  Feeding tube in situ  + renal failure (091403),09,0914,091403,0914035
+3,Paragraph,091404,Tube feed - Condition specific (paed),        091404  Tube feed - Condition specific (paed),09,0914,091404,
+4,Subparagraph,0914041,Feeding tube in situ + impaired GI function/malab (091404),            0914041  Feeding tube in situ + impaired GI function/malab (091404),09,0914,091404,0914041
+3,Paragraph,091405,Tube feed - Fortifier condition specific,        091405  Tube feed - Fortifier condition specific,09,0914,091405,
+4,Subparagraph,0914051,Feeding tube in situ+additional protein requirement (041405),            0914051  Feeding tube in situ+additional protein requirement (041405),09,0914,091405,0914051
+4,Subparagraph,0914052,Feeding tube in situ + additional fibre requirement (041505),            0914052  Feeding tube in situ + additional fibre requirement (041505),09,0914,091405,0914052
+3,Paragraph,091406,Non ACBS tube feed,        091406  Non ACBS tube feed,09,0914,091406,
+4,Subparagraph,0914061,Feeding tube in situ (091406),            0914061  Feeding tube in situ (091406),09,0914,091406,0914061
+3,Paragraph,091407,Non-ACBS condition specific tube feed,        091407  Non-ACBS condition specific tube feed,09,0914,091407,
+4,Subparagraph,0914071,Feeding tube in situ (091407),            0914071  Feeding tube in situ (091407),09,0914,091407,0914071
+4,Subparagraph,0914072,Feeding tube in situ + fat malabsorption (091407),            0914072  Feeding tube in situ + fat malabsorption (091407),09,0914,091407,0914072
+1,Chapter,10,Musculoskeletal and Joint Diseases,10  Musculoskeletal and Joint Diseases,10,,,
+2,Section,1001,Drugs used in rheumatic diseases and gout,    1001  Drugs used in rheumatic diseases and gout,10,1001,,
+3,Paragraph,100101,Non-steroidal anti-inflammatory drugs,        100101  Non-steroidal anti-inflammatory drugs,10,1001,100101,
+4,Subparagraph,1001010,Non-steroidal anti-inflammatory drugs,            1001010  Non-steroidal anti-inflammatory drugs,10,1001,100101,1001010
+3,Paragraph,100102,Corticosteroids,        100102  Corticosteroids,10,1001,100102,
+4,Subparagraph,1001022,Local corticosteroid injections,            1001022  Local corticosteroid injections,10,1001,100102,1001022
+3,Paragraph,100103,Rheumatic disease suppressant drugs,        100103  Rheumatic disease suppressant drugs,10,1001,100103,
+4,Subparagraph,1001030,Rheumatic disease suppressant drugs,            1001030  Rheumatic disease suppressant drugs,10,1001,100103,1001030
+3,Paragraph,100104,Gout and cytotoxic induced hyperuicaemia,        100104  Gout and cytotoxic induced hyperuicaemia,10,1001,100104,
+4,Subparagraph,1001040,Gout and cytotoxic induced hyperiuicaemia,            1001040  Gout and cytotoxic induced hyperiuicaemia,10,1001,100104,1001040
+3,Paragraph,100105,Other drugs for rheumatic diseases,        100105  Other drugs for rheumatic diseases,10,1001,100105,
+4,Subparagraph,1001050,Other drugs for rheumatic diseases,            1001050  Other drugs for rheumatic diseases,10,1001,100105,1001050
+2,Section,1002,Drugs used in neuromuscular disorders,    1002  Drugs used in neuromuscular disorders,10,1002,,
+3,Paragraph,100201,Drugs which enhance neuromuscular transmission,        100201  Drugs which enhance neuromuscular transmission,10,1002,100201,
+4,Subparagraph,1002010,Drugs which enhance neuromuscular transmission,            1002010  Drugs which enhance neuromuscular transmission,10,1002,100201,1002010
+3,Paragraph,100202,Skeletal muscle relaxants,        100202  Skeletal muscle relaxants,10,1002,100202,
+4,Subparagraph,1002020,Skeletal muscle relaxants,            1002020  Skeletal muscle relaxants,10,1002,100202,1002020
+2,Section,1003,Drugs for soft-tissue disorders and topical pain relief,    1003  Drugs for soft-tissue disorders and topical pain relief,10,1003,,
+3,Paragraph,100301,Enzymes,        100301  Enzymes,10,1003,100301,
+4,Subparagraph,1003010,Enzymes,            1003010  Enzymes,10,1003,100301,1003010
+3,Paragraph,100302,"Rubefacients, topical NSAIDs, capsaicin and poultices","        100302  Rubefacients, topical NSAIDs, capsaicin and poultices",10,1003,100302,
+4,Subparagraph,1003020,"Rubefacients, topical NSAIDS, capsaicin and poultice","            1003020  Rubefacients, topical NSAIDS, capsaicin and poultice",10,1003,100302,1003020
+1,Chapter,11,Eye,11  Eye,11,,,
+2,Section,1103,Anti-infective eye preparations,    1103  Anti-infective eye preparations,11,1103,,
+3,Paragraph,110301,Antibacterials,        110301  Antibacterials,11,1103,110301,
+4,Subparagraph,1103010,Antibacterials,            1103010  Antibacterials,11,1103,110301,1103010
+3,Paragraph,110302,Antifungals,        110302  Antifungals,11,1103,110302,
+4,Subparagraph,1103020,Antifungals,            1103020  Antifungals,11,1103,110302,1103020
+3,Paragraph,110303,Antivirals,        110303  Antivirals,11,1103,110303,
+4,Subparagraph,1103030,Antivirals,            1103030  Antivirals,11,1103,110303,1103030
+2,Section,1104,Corticosteroids and other anti-inflammatory preparations,    1104  Corticosteroids and other anti-inflammatory preparations,11,1104,,
+3,Paragraph,110401,Corticosteroids,        110401  Corticosteroids,11,1104,110401,
+4,Subparagraph,1104010,Corticosteroids,            1104010  Corticosteroids,11,1104,110401,1104010
+3,Paragraph,110402,Other anti-inflammatory preparations,        110402  Other anti-inflammatory preparations,11,1104,110402,
+4,Subparagraph,1104020,Other anti-inflammatory preparations,            1104020  Other anti-inflammatory preparations,11,1104,110402,1104020
+2,Section,1105,Mydriatics and cycloplegics,    1105  Mydriatics and cycloplegics,11,1105,,
+3,Paragraph,110500,Mydriatics and cycloplegics,        110500  Mydriatics and cycloplegics,11,1105,110500,
+4,Subparagraph,1105000,Mydriatics and cycloplegics,            1105000  Mydriatics and cycloplegics,11,1105,110500,1105000
+2,Section,1106,Treatment of glaucoma,    1106  Treatment of glaucoma,11,1106,,
+3,Paragraph,110600,Treatment of glaucoma,        110600  Treatment of glaucoma,11,1106,110600,
+4,Subparagraph,1106000,Treatment of glaucoma,            1106000  Treatment of glaucoma,11,1106,110600,1106000
+2,Section,1107,Local anaesthetics,    1107  Local anaesthetics,11,1107,,
+3,Paragraph,110700,Local anaesthetics,        110700  Local anaesthetics,11,1107,110700,
+4,Subparagraph,1107000,Local anaesthetics,            1107000  Local anaesthetics,11,1107,110700,1107000
+2,Section,1108,Miscellaneous ophthalmic preparations,    1108  Miscellaneous ophthalmic preparations,11,1108,,
+3,Paragraph,110801,"Tear deficiency, eye lubricant and astringent","        110801  Tear deficiency, eye lubricant and astringent",11,1108,110801,
+4,Subparagraph,1108010,"Tear deficiency, eye lubricant/astringent","            1108010  Tear deficiency, eye lubricant/astringent",11,1108,110801,1108010
+3,Paragraph,110802,Ocular diagnostic & peri-operative prepn & photodynamic tt,        110802  Ocular diagnostic & peri-operative prepn & photodynamic tt,11,1108,110802,
+4,Subparagraph,1108020,Ocular diagnostic & peri-operative prepn & photodynamic tt,            1108020  Ocular diagnostic & peri-operative prepn & photodynamic tt,11,1108,110802,1108020
+3,Paragraph,110803,Other eye preparations,        110803  Other eye preparations,11,1108,110803,
+4,Subparagraph,1108030,Other eye preparations,            1108030  Other eye preparations,11,1108,110803,1108030
+1,Chapter,12,"Ear, Nose and Oropharynx","12  Ear, Nose and Oropharynx",12,,,
+2,Section,1201,Drugs acting on the ear,    1201  Drugs acting on the ear,12,1201,,
+3,Paragraph,120101,Otitis externa,        120101  Otitis externa,12,1201,120101,
+4,Subparagraph,1201010,Otitis externa,            1201010  Otitis externa,12,1201,120101,1201010
+3,Paragraph,120103,Removal of ear wax and other substances,        120103  Removal of ear wax and other substances,12,1201,120103,
+4,Subparagraph,1201030,Removal of ear wax and other substances,            1201030  Removal of ear wax and other substances,12,1201,120103,1201030
+2,Section,1202,Drugs acting on the nose,    1202  Drugs acting on the nose,12,1202,,
+3,Paragraph,120201,Drugs used in nasal allergy,        120201  Drugs used in nasal allergy,12,1202,120201,
+4,Subparagraph,1202010,Drugs used in nasal allergy,            1202010  Drugs used in nasal allergy,12,1202,120201,1202010
+3,Paragraph,120202,Topical nasal decongestants,        120202  Topical nasal decongestants,12,1202,120202,
+4,Subparagraph,1202020,Topical nasal decongestants,            1202020  Topical nasal decongestants,12,1202,120202,1202020
+3,Paragraph,120203,Nasal preparations for infection,        120203  Nasal preparations for infection,12,1202,120203,
+4,Subparagraph,1202030,Nasal preparations for infection,            1202030  Nasal preparations for infection,12,1202,120203,1202030
+2,Section,1203,Drugs acting on the oropharynx,    1203  Drugs acting on the oropharynx,12,1203,,
+3,Paragraph,120301,Drugs for oral ulceration and inflammation,        120301  Drugs for oral ulceration and inflammation,12,1203,120301,
+4,Subparagraph,1203010,Drugs for oral ulceration and inflammation,            1203010  Drugs for oral ulceration and inflammation,12,1203,120301,1203010
+3,Paragraph,120302,Oropharyngeal anti-infective drugs,        120302  Oropharyngeal anti-infective drugs,12,1203,120302,
+4,Subparagraph,1203020,Oropharyngeal anti-infective drugs,            1203020  Oropharyngeal anti-infective drugs,12,1203,120302,1203020
+3,Paragraph,120303,Lozenges and sprays,        120303  Lozenges and sprays,12,1203,120303,
+4,Subparagraph,1203030,Lozenges and sprays,            1203030  Lozenges and sprays,12,1203,120303,1203030
+3,Paragraph,120304,"Mouth-washes, gargles and dentifrices","        120304  Mouth-washes, gargles and dentifrices",12,1203,120304,
+4,Subparagraph,1203040,"Mouth-washes, gargles and dentifrices","            1203040  Mouth-washes, gargles and dentifrices",12,1203,120304,1203040
+3,Paragraph,120305,Treatment of dry mouth,        120305  Treatment of dry mouth,12,1203,120305,
+4,Subparagraph,1203050,Treatment of dry mouth,            1203050  Treatment of dry mouth,12,1203,120305,1203050
+1,Chapter,13,Skin,13  Skin,13,,,
+2,Section,1301,Management of skin conditions,    1301  Management of skin conditions,13,1301,,
+3,Paragraph,130101,Management of skin conditions,        130101  Management of skin conditions,13,1301,130101,
+4,Subparagraph,1301010,Vehicles,            1301010  Vehicles,13,1301,130101,1301010
+2,Section,1302,Emollient and barrier preparations,    1302  Emollient and barrier preparations,13,1302,,
+3,Paragraph,130201,Emollients,        130201  Emollients,13,1302,130201,
+4,Subparagraph,1302010,Emollients,            1302010  Emollients,13,1302,130201,1302010
+4,Subparagraph,1302011,Emollient bath and shower preparations,            1302011  Emollient bath and shower preparations,13,1302,130201,1302011
+3,Paragraph,130202,Barrier preparations,        130202  Barrier preparations,13,1302,130202,
+4,Subparagraph,1302020,Barrier preparations,            1302020  Barrier preparations,13,1302,130202,1302020
+3,Paragraph,130203,Dusting-powders,        130203  Dusting-powders,13,1302,130203,
+4,Subparagraph,1302030,Dusting-powders,            1302030  Dusting-powders,13,1302,130203,1302030
+2,Section,1303,Topical local anaesthetics and antipruritics,    1303  Topical local anaesthetics and antipruritics,13,1303,,
+3,Paragraph,130300,Topical local anaesthetics and antipruritics,        130300  Topical local anaesthetics and antipruritics,13,1303,130300,
+4,Subparagraph,1303000,Topical local anaesthetics and antipruritics,            1303000  Topical local anaesthetics and antipruritics,13,1303,130300,1303000
+2,Section,1304,Topical corticosteroids,    1304  Topical corticosteroids,13,1304,,
+3,Paragraph,130400,Topical corticosteroids,        130400  Topical corticosteroids,13,1304,130400,
+4,Subparagraph,1304000,Topical corticosteroids,            1304000  Topical corticosteroids,13,1304,130400,1304000
+2,Section,1305,Preparations for eczema and psoriasis,    1305  Preparations for eczema and psoriasis,13,1305,,
+3,Paragraph,130501,Preparations for eczema,        130501  Preparations for eczema,13,1305,130501,
+4,Subparagraph,1305010,Preparations for eczema,            1305010  Preparations for eczema,13,1305,130501,1305010
+3,Paragraph,130502,Preparations for psoriasis,        130502  Preparations for psoriasis,13,1305,130502,
+4,Subparagraph,1305020,Preparations for psoriasis,            1305020  Preparations for psoriasis,13,1305,130502,1305020
+3,Paragraph,130503,Drugs affecting the immune response,        130503  Drugs affecting the immune response,13,1305,130503,
+4,Subparagraph,1305030,Drugs affecting the immune response,            1305030  Drugs affecting the immune response,13,1305,130503,1305030
+2,Section,1306,Acne and rosacea,    1306  Acne and rosacea,13,1306,,
+3,Paragraph,130601,Topical preparations for acne,        130601  Topical preparations for acne,13,1306,130601,
+4,Subparagraph,1306010,Topical preparations for acne,            1306010  Topical preparations for acne,13,1306,130601,1306010
+3,Paragraph,130602,Oral preparations for acne,        130602  Oral preparations for acne,13,1306,130602,
+4,Subparagraph,1306020,Oral preparations for acne,            1306020  Oral preparations for acne,13,1306,130602,1306020
+3,Paragraph,130603,Topical preparation for rosacea,        130603  Topical preparation for rosacea,13,1306,130603,
+4,Subparagraph,1306030,Topical preparation for rosacea,            1306030  Topical preparation for rosacea,13,1306,130603,1306030
+2,Section,1307,Preparations for warts and calluses,    1307  Preparations for warts and calluses,13,1307,,
+3,Paragraph,130700,Preparations for warts and calluses,        130700  Preparations for warts and calluses,13,1307,130700,
+4,Subparagraph,1307000,Preparations for warts and calluses,            1307000  Preparations for warts and calluses,13,1307,130700,1307000
+2,Section,1308,Sunscreens and camouflagers,    1308  Sunscreens and camouflagers,13,1308,,
+3,Paragraph,130801,Sunscreening preparations,        130801  Sunscreening preparations,13,1308,130801,
+4,Subparagraph,1308010,Sunscreening preparations,            1308010  Sunscreening preparations,13,1308,130801,1308010
+3,Paragraph,130802,Camouflagers,        130802  Camouflagers,13,1308,130802,
+4,Subparagraph,1308020,Camouflagers,            1308020  Camouflagers,13,1308,130802,1308020
+2,Section,1309,Shampoo and other preparations for scalp and hair conditions,    1309  Shampoo and other preparations for scalp and hair conditions,13,1309,,
+3,Paragraph,130900,Shampoo and other preparations for scalp and hair conditions,        130900  Shampoo and other preparations for scalp and hair conditions,13,1309,130900,
+4,Subparagraph,1309000,Shampoos and some other scalp preparations,            1309000  Shampoos and some other scalp preparations,13,1309,130900,1309000
+2,Section,1310,Anti-infective skin preparations,    1310  Anti-infective skin preparations,13,1310,,
+3,Paragraph,131001,Antibacterial preparations,        131001  Antibacterial preparations,13,1310,131001,
+4,Subparagraph,1310011,Antibacterial preparations only used topically,            1310011  Antibacterial preparations only used topically,13,1310,131001,1310011
+4,Subparagraph,1310012,Antibacterial preparations also used systemically,            1310012  Antibacterial preparations also used systemically,13,1310,131001,1310012
+3,Paragraph,131002,Antifungal preparations,        131002  Antifungal preparations,13,1310,131002,
+4,Subparagraph,1310020,Antifungal preparations,            1310020  Antifungal preparations,13,1310,131002,1310020
+3,Paragraph,131003,Antiviral preparations,        131003  Antiviral preparations,13,1310,131003,
+4,Subparagraph,1310030,Antiviral preparations,            1310030  Antiviral preparations,13,1310,131003,1310030
+3,Paragraph,131004,Parasiticidal preparations,        131004  Parasiticidal preparations,13,1310,131004,
+4,Subparagraph,1310040,Parasiticidal preparations,            1310040  Parasiticidal preparations,13,1310,131004,1310040
+3,Paragraph,131005,Preparations for minor cuts and abrasions,        131005  Preparations for minor cuts and abrasions,13,1310,131005,
+4,Subparagraph,1310050,Preparations for minor cuts and abrasions,            1310050  Preparations for minor cuts and abrasions,13,1310,131005,1310050
+2,Section,1311,"Skin cleansers,antiseptics and desloughing agents","    1311  Skin cleansers,antiseptics and desloughing agents",13,1311,,
+3,Paragraph,131101,Alcohols and saline,        131101  Alcohols and saline,13,1311,131101,
+4,Subparagraph,1311010,Alcohols and saline,            1311010  Alcohols and saline,13,1311,131101,1311010
+3,Paragraph,131102,Chlorhexidine salts,        131102  Chlorhexidine salts,13,1311,131102,
+4,Subparagraph,1311020,Chlorhexidine salts,            1311020  Chlorhexidine salts,13,1311,131102,1311020
+3,Paragraph,131103,Cationic surfactants and soaps,        131103  Cationic surfactants and soaps,13,1311,131103,
+4,Subparagraph,1311030,Cationic surfactants and soaps,            1311030  Cationic surfactants and soaps,13,1311,131103,1311030
+3,Paragraph,131104,Chlorine and iodine,        131104  Chlorine and iodine,13,1311,131104,
+4,Subparagraph,1311040,Chlorine and iodine,            1311040  Chlorine and iodine,13,1311,131104,1311040
+3,Paragraph,131105,Phenolics,        131105  Phenolics,13,1311,131105,
+4,Subparagraph,1311050,Phenolics,            1311050  Phenolics,13,1311,131105,1311050
+3,Paragraph,131106,Oxidisers and dyes,        131106  Oxidisers and dyes,13,1311,131106,
+4,Subparagraph,1311060,Oxidisers and dyes,            1311060  Oxidisers and dyes,13,1311,131106,1311060
+3,Paragraph,131107,Desloughing agents,        131107  Desloughing agents,13,1311,131107,
+4,Subparagraph,1311070,Desloughing agents,            1311070  Desloughing agents,13,1311,131107,1311070
+2,Section,1312,Antiperspirants,    1312  Antiperspirants,13,1312,,
+3,Paragraph,131200,Antiperspirants,        131200  Antiperspirants,13,1312,131200,
+4,Subparagraph,1312000,Antiperspirants,            1312000  Antiperspirants,13,1312,131200,1312000
+2,Section,1313,Wound management products,    1313  Wound management products,13,1313,,
+3,Paragraph,131301,Medicated stockings,        131301  Medicated stockings,13,1313,131301,
+4,Subparagraph,1313010,Medicated stockings,            1313010  Medicated stockings,13,1313,131301,1313010
+3,Paragraph,131308,Gel and colloid dressings,        131308  Gel and colloid dressings,13,1313,131308,
+4,Subparagraph,1313080,Gel and colloid dressings,            1313080  Gel and colloid dressings,13,1313,131308,1313080
+2,Section,1314,Topical circulatory preparations,    1314  Topical circulatory preparations,13,1314,,
+3,Paragraph,131400,Topical circulatory preparations,        131400  Topical circulatory preparations,13,1314,131400,
+4,Subparagraph,1314000,Topical circulatory preparations,            1314000  Topical circulatory preparations,13,1314,131400,1314000
+2,Section,1315,Miscellaneous topical preparations,    1315  Miscellaneous topical preparations,13,1315,,
+3,Paragraph,131500,Miscellaneous topical preparations,        131500  Miscellaneous topical preparations,13,1315,131500,
+4,Subparagraph,1315000,Miscellaneous topical preparations,            1315000  Miscellaneous topical preparations,13,1315,131500,1315000
+1,Chapter,14,Immunological Products and Vaccines,14  Immunological Products and Vaccines,14,,,
+2,Section,1403,Diagnostic vaccines,    1403  Diagnostic vaccines,14,1403,,
+3,Paragraph,140300,Diagnostic vaccines,        140300  Diagnostic vaccines,14,1403,140300,
+4,Subparagraph,1403000,Diagnostic vaccines,            1403000  Diagnostic vaccines,14,1403,140300,1403000
+2,Section,1404,Vaccines and antisera,    1404  Vaccines and antisera,14,1404,,
+3,Paragraph,140400,Vaccines and antisera,        140400  Vaccines and antisera,14,1404,140400,
+4,Subparagraph,1404000,Vaccines and antisera,            1404000  Vaccines and antisera,14,1404,140400,1404000
+2,Section,1405,Immunoglobulins,    1405  Immunoglobulins,14,1405,,
+3,Paragraph,140500,Other immunoglobulins,        140500  Other immunoglobulins,14,1405,140500,
+4,Subparagraph,1405000,Other immunoglobulins,            1405000  Other immunoglobulins,14,1405,140500,1405000
+3,Paragraph,140501,Normal immunoglobulin,        140501  Normal immunoglobulin,14,1405,140501,
+4,Subparagraph,1405010,Normal immunoglobulin,            1405010  Normal immunoglobulin,14,1405,140501,1405010
+3,Paragraph,140502,Disease-specific immunoglobulins,        140502  Disease-specific immunoglobulins,14,1405,140502,
+4,Subparagraph,1405020,Disease-specific immunoglobulins,            1405020  Disease-specific immunoglobulins,14,1405,140502,1405020
+3,Paragraph,140503,Anti-D (Rho) immunoglobulin,        140503  Anti-D (Rho) immunoglobulin,14,1405,140503,
+4,Subparagraph,1405030,Anti-D (Rho) immunoglobulin,            1405030  Anti-D (Rho) immunoglobulin,14,1405,140503,1405030
+1,Chapter,15,Anaesthesia,15  Anaesthesia,15,,,
+2,Section,1501,General anaesthesia,    1501  General anaesthesia,15,1501,,
+3,Paragraph,150101,Intravenous anaesthetics,        150101  Intravenous anaesthetics,15,1501,150101,
+4,Subparagraph,1501010,Intravenous anaesthetics,            1501010  Intravenous anaesthetics,15,1501,150101,1501010
+3,Paragraph,150102,Inhalational anaesthetics,        150102  Inhalational anaesthetics,15,1501,150102,
+4,Subparagraph,1501020,Inhalational anaesthetics,            1501020  Inhalational anaesthetics,15,1501,150102,1501020
+3,Paragraph,150103,Antimuscarinic drugs,        150103  Antimuscarinic drugs,15,1501,150103,
+4,Subparagraph,1501030,Antimuscarinic drugs,            1501030  Antimuscarinic drugs,15,1501,150103,1501030
+3,Paragraph,150104,Sedative and analgesic peri-operative drgs,        150104  Sedative and analgesic peri-operative drgs,15,1501,150104,
+4,Subparagraph,1501041,Benzodiazepines,            1501041  Benzodiazepines,15,1501,150104,1501041
+4,Subparagraph,1501042,Non-opioid analgesics,            1501042  Non-opioid analgesics,15,1501,150104,1501042
+4,Subparagraph,1501043,Opioid analgesics,            1501043  Opioid analgesics,15,1501,150104,1501043
+3,Paragraph,150105,Neuromuscular blocking drugs,        150105  Neuromuscular blocking drugs,15,1501,150105,
+4,Subparagraph,1501050,Neuromuscular blocking drugs,            1501050  Neuromuscular blocking drugs,15,1501,150105,1501050
+3,Paragraph,150106,Anticholinesterases used in anaesthesia,        150106  Anticholinesterases used in anaesthesia,15,1501,150106,
+4,Subparagraph,1501060,Anticholinesterases used in anaesthesia,            1501060  Anticholinesterases used in anaesthesia,15,1501,150106,1501060
+3,Paragraph,150107,Antagonists for respiratory depression,        150107  Antagonists for respiratory depression,15,1501,150107,
+4,Subparagraph,1501070,Antagonists for respiratory depression,            1501070  Antagonists for respiratory depression,15,1501,150107,1501070
+3,Paragraph,150108,Drugs for malignant hyperthermia,        150108  Drugs for malignant hyperthermia,15,1501,150108,
+4,Subparagraph,1501080,Drugs for malignant hyperthermia,            1501080  Drugs for malignant hyperthermia,15,1501,150108,1501080
+2,Section,1502,Local anaesthesia,    1502  Local anaesthesia,15,1502,,
+3,Paragraph,150201,Local anaesthetics,        150201  Local anaesthetics,15,1502,150201,
+4,Subparagraph,1502010,Local anaesthetics,            1502010  Local anaesthetics,15,1502,150201,1502010
+1,Chapter,18,Preparations used in Diagnosis,18  Preparations used in Diagnosis,18,,,
+2,Section,1803,X-Ray contrast media,    1803  X-Ray contrast media,18,1803,,
+3,Paragraph,180300,X-ray contrast media,        180300  X-ray contrast media,18,1803,180300,
+4,Subparagraph,1803000,X-ray contrast media,            1803000  X-ray contrast media,18,1803,180300,1803000
+2,Section,1804,Diagnostic agents,    1804  Diagnostic agents,18,1804,,
+3,Paragraph,180400,Diagnostic agents,        180400  Diagnostic agents,18,1804,180400,
+4,Subparagraph,1804000,Diagnostic agents,            1804000  Diagnostic agents,18,1804,180400,1804000
+1,Chapter,19,Other Drugs and Preparations,19  Other Drugs and Preparations,19,,,
+2,Section,1901,"Alcohol, wines and spirits","    1901  Alcohol, wines and spirits",19,1901,,
+3,Paragraph,190100,"Alcohol, wines and spirits","        190100  Alcohol, wines and spirits",19,1901,190100,
+4,Subparagraph,1901000,"Alcohol, wines and spirits","            1901000  Alcohol, wines and spirits",19,1901,190100,1901000
+2,Section,1902,Selective preparations,    1902  Selective preparations,19,1902,,
+3,Paragraph,190201,Individually formulated preparations bought in,        190201  Individually formulated preparations bought in,19,1902,190201,
+4,Subparagraph,1902010,Individually formulated preparations bought in,            1902010  Individually formulated preparations bought in,19,1902,190201,1902010
+3,Paragraph,190202,Individually formulated preparations prepared extemp,        190202  Individually formulated preparations prepared extemp,19,1902,190202,
+4,Subparagraph,1902020,Individually formulated preparations prepared extemp,            1902020  Individually formulated preparations prepared extemp,19,1902,190202,1902020
+3,Paragraph,190203,Homeopathic preparations,        190203  Homeopathic preparations,19,1902,190203,
+4,Subparagraph,1902030,Homeopathic preparations,            1902030  Homeopathic preparations,19,1902,190203,1902030
+3,Paragraph,190205,Household and other over the counter lines,        190205  Household and other over the counter lines,19,1902,190205,
+4,Subparagraph,1902050,Household and other over the counter lines,            1902050  Household and other over the counter lines,19,1902,190205,1902050
+4,Subparagraph,1902055,Toiletries,            1902055  Toiletries,19,1902,190205,1902055
+3,Paragraph,190207,Poisoning antidotes,        190207  Poisoning antidotes,19,1902,190207,
+4,Subparagraph,1902070,Poisoning antidotes,            1902070  Poisoning antidotes,19,1902,190207,1902070
+2,Section,1904,Single substances,    1904  Single substances,19,1904,,
+3,Paragraph,190400,Single substances,        190400  Single substances,19,1904,190400,
+4,Subparagraph,1904000,Single substances,            1904000  Single substances,19,1904,190400,1904000
+2,Section,1905,Other preparations,    1905  Other preparations,19,1905,,
+3,Paragraph,190500,Other preparations,        190500  Other preparations,19,1905,190500,
+4,Subparagraph,1905000,Other preparations,            1905000  Other preparations,19,1905,190500,1905000
+2,Section,1906,Acids,    1906  Acids,19,1906,,
+3,Paragraph,190600,Acids,        190600  Acids,19,1906,190600,
+4,Subparagraph,1906000,Acids,            1906000  Acids,19,1906,190600,1906000
+3,Paragraph,190601,Concentrated waters,        190601  Concentrated waters,19,1906,190601,
+4,Subparagraph,1906010,Concentrated waters,            1906010  Concentrated waters,19,1906,190601,1906010
+3,Paragraph,190603,Extracts,        190603  Extracts,19,1906,190603,
+4,Subparagraph,1906030,Extracts,            1906030  Extracts,19,1906,190603,1906030
+3,Paragraph,190605,Oils,        190605  Oils,19,1906,190605,
+4,Subparagraph,1906050,Oils,            1906050  Oils,19,1906,190605,1906050
+3,Paragraph,190606,Tinctures,        190606  Tinctures,19,1906,190606,
+4,Subparagraph,1906060,Tinctures,            1906060  Tinctures,19,1906,190606,1906060
+3,Paragraph,190607,Syrups,        190607  Syrups,19,1906,190607,
+4,Subparagraph,1906070,Syrups,            1906070  Syrups,19,1906,190607,1906070
+2,Section,1907,"Base,diluent, suspending agents and stabilisers","    1907  Base,diluent, suspending agents and stabilisers",19,1907,,
+3,Paragraph,190700,"Base,diluent, suspending agents and stabilisers","        190700  Base,diluent, suspending agents and stabilisers",19,1907,190700,
+4,Subparagraph,1907000,"Base,diluent, suspending agents and stabilisers","            1907000  Base,diluent, suspending agents and stabilisers",19,1907,190700,1907000
+2,Section,1908,"Colouring,flavouring and sweetening agents","    1908  Colouring,flavouring and sweetening agents",19,1908,,
+3,Paragraph,190800,"Colouring,flavouring and sweetening agents","        190800  Colouring,flavouring and sweetening agents",19,1908,190800,
+4,Subparagraph,1908000,"Colouring,flavouring and sweetening agents","            1908000  Colouring,flavouring and sweetening agents",19,1908,190800,1908000
+2,Section,1909,"Disinfectants, preservatives and sterilising agents","    1909  Disinfectants, preservatives and sterilising agents",19,1909,,
+3,Paragraph,190900,"Disinfectants, preservatives and sterilising agents","        190900  Disinfectants, preservatives and sterilising agents",19,1909,190900,
+4,Subparagraph,1909000,"Disinfectants, preservatives and sterilising agents","            1909000  Disinfectants, preservatives and sterilising agents",19,1909,190900,1909000
+2,Section,1913,Cordials and soft drinks,    1913  Cordials and soft drinks,19,1913,,
+3,Paragraph,191300,Cordials and soft drinks,        191300  Cordials and soft drinks,19,1913,191300,
+4,Subparagraph,1913000,Cordials and soft drinks,            1913000  Cordials and soft drinks,19,1913,191300,1913000
+2,Section,1914,Waters,    1914  Waters,19,1914,,
+3,Paragraph,191401,Sterile water,        191401  Sterile water,19,1914,191401,
+4,Subparagraph,1914010,Sterile water,            1914010  Sterile water,19,1914,191401,1914010
+3,Paragraph,191402,Waters,        191402  Waters,19,1914,191402,
+4,Subparagraph,1914020,Waters,            1914020  Waters,19,1914,191402,1914020
+2,Section,1915,Other gases,    1915  Other gases,19,1915,,
+3,Paragraph,191500,Other gases,        191500  Other gases,19,1915,191500,
+4,Subparagraph,1915000,Other gases,            1915000  Other gases,19,1915,191500,1915000
+1,Chapter,20,Dressings,20  Dressings,20,,,
+2,Section,2001,Absorbent Cottons,    2001  Absorbent Cottons,20,2001,,
+3,Paragraph,2001,Absorbent Cottons,        2001  Absorbent Cottons,20,2001,2001,
+4,Subparagraph,2001,Absorbent Cottons,            2001  Absorbent Cottons,20,2001,2001,2001
+2,Section,2002,Arm Sling/Bandages,    2002  Arm Sling/Bandages,20,2002,,
+3,Paragraph,2002,Arm Sling/Bandages,        2002  Arm Sling/Bandages,20,2002,2002,
+4,Subparagraph,2002,Arm Sling/Bandages,            2002  Arm Sling/Bandages,20,2002,2002,2002
+2,Section,2003,Wound Management & Other Dressings,    2003  Wound Management & Other Dressings,20,2003,,
+3,Paragraph,2003,Wound Management & Other Dressings,        2003  Wound Management & Other Dressings,20,2003,2003,
+4,Subparagraph,2003,Wound Management & Other Dressings,            2003  Wound Management & Other Dressings,20,2003,2003,2003
+2,Section,2004,Gauzes & Gauze Tissue,    2004  Gauzes & Gauze Tissue,20,2004,,
+3,Paragraph,2004,Gauzes & Gauze Tissue,        2004  Gauzes & Gauze Tissue,20,2004,2004,
+4,Subparagraph,2004,Gauzes & Gauze Tissue,            2004  Gauzes & Gauze Tissue,20,2004,2004,2004
+2,Section,2005,Tracheostomy & Laryngectomy Appliances,    2005  Tracheostomy & Laryngectomy Appliances,20,2005,,
+3,Paragraph,2005,Tracheostomy & Laryngectomy Appliances,        2005  Tracheostomy & Laryngectomy Appliances,20,2005,2005,
+4,Subparagraph,2005,Tracheostomy & Laryngectomy Appliances,            2005  Tracheostomy & Laryngectomy Appliances,20,2005,2005,2005
+2,Section,2006,Foam,    2006  Foam,20,2006,,
+3,Paragraph,2006,Foam,        2006  Foam,20,2006,2006,
+4,Subparagraph,2006,Foam,            2006  Foam,20,2006,2006,2006
+2,Section,2007,Lints,    2007  Lints,20,2007,,
+3,Paragraph,2007,Lints,        2007  Lints,20,2007,2007,
+4,Subparagraph,2007,Lints,            2007  Lints,20,2007,2007,2007
+2,Section,2008,Plasters,    2008  Plasters,20,2008,,
+3,Paragraph,2008,Plasters,        2008  Plasters,20,2008,2008,
+4,Subparagraph,2008,Plasters,            2008  Plasters,20,2008,2008,2008
+2,Section,2009,Stockinette,    2009  Stockinette,20,2009,,
+3,Paragraph,2009,Stockinette,        2009  Stockinette,20,2009,2009,
+4,Subparagraph,2009,Stockinette,            2009  Stockinette,20,2009,2009,2009
+2,Section,2010,Surgical Adhesive Tape,    2010  Surgical Adhesive Tape,20,2010,,
+3,Paragraph,2010,Surgical Adhesive Tape,        2010  Surgical Adhesive Tape,20,2010,2010,
+4,Subparagraph,2010,Surgical Adhesive Tape,            2010  Surgical Adhesive Tape,20,2010,2010,2010
+2,Section,2011,Surgical Sutures,    2011  Surgical Sutures,20,2011,,
+3,Paragraph,2011,Surgical Sutures,        2011  Surgical Sutures,20,2011,2011,
+4,Subparagraph,2011,Surgical Sutures,            2011  Surgical Sutures,20,2011,2011,2011
+2,Section,2012,Swabs,    2012  Swabs,20,2012,,
+3,Paragraph,2012,Swabs,        2012  Swabs,20,2012,2012,
+4,Subparagraph,2012,Swabs,            2012  Swabs,20,2012,2012,2012
+2,Section,2014,"Skin Closure Strips, Sterile","    2014  Skin Closure Strips, Sterile",20,2014,,
+3,Paragraph,2014,"Skin Closure Strips, Sterile","        2014  Skin Closure Strips, Sterile",20,2014,2014,
+4,Subparagraph,2014,"Skin Closure Strips, Sterile","            2014  Skin Closure Strips, Sterile",20,2014,2014,2014
+2,Section,2015,"Skin Adhesive, Sterile","    2015  Skin Adhesive, Sterile",20,2015,,
+3,Paragraph,2015,"Skin Adhesive, Sterile","        2015  Skin Adhesive, Sterile",20,2015,2015,
+4,Subparagraph,2015,"Skin Adhesive, Sterile","            2015  Skin Adhesive, Sterile",20,2015,2015,2015
+2,Section,2017,Cervical Collar,    2017  Cervical Collar,20,2017,,
+3,Paragraph,2017,Cervical Collar,        2017  Cervical Collar,20,2017,2017,
+4,Subparagraph,2017,Cervical Collar,            2017  Cervical Collar,20,2017,2017,2017
+2,Section,2018,Cellulose Wadding BP 1988,    2018  Cellulose Wadding BP 1988,20,2018,,
+3,Paragraph,2018,Cellulose Wadding BP 1988,        2018  Cellulose Wadding BP 1988,20,2018,2018,
+4,Subparagraph,2018,Cellulose Wadding BP 1988,            2018  Cellulose Wadding BP 1988,20,2018,2018,2018
+2,Section,2020,Silk Garments,    2020  Silk Garments,20,2020,,
+3,Paragraph,2020,Silk Garments,        2020  Silk Garments,20,2020,2020,
+4,Subparagraph,2020,Silk Garments,            2020  Silk Garments,20,2020,2020,2020
+1,Chapter,21,Appliances,21  Appliances,21,,,
+2,Section,2101,Other Appliances,    2101  Other Appliances,21,2101,,
+3,Paragraph,2101,Other Appliances,        2101  Other Appliances,21,2101,2101,
+4,Subparagraph,2101,Other Appliances,            2101  Other Appliances,21,2101,2101,2101
+2,Section,2102,Catheters,    2102  Catheters,21,2102,,
+3,Paragraph,2102,Catheters,        2102  Catheters,21,2102,2102,
+4,Subparagraph,2102,Catheters,            2102  Catheters,21,2102,2102,2102
+2,Section,2103,Chiropody Appliances,    2103  Chiropody Appliances,21,2103,,
+3,Paragraph,2103,Chiropody Appliances,        2103  Chiropody Appliances,21,2103,2103,
+4,Subparagraph,2103,Chiropody Appliances,            2103  Chiropody Appliances,21,2103,2103,2103
+2,Section,2104,Contraceptive Devices,    2104  Contraceptive Devices,21,2104,,
+3,Paragraph,2104,Contraceptive Devices,        2104  Contraceptive Devices,21,2104,2104,
+4,Subparagraph,2104,Contraceptive Devices,            2104  Contraceptive Devices,21,2104,2104,2104
+2,Section,2106,Trusses,    2106  Trusses,21,2106,,
+3,Paragraph,2106,Trusses,        2106  Trusses,21,2106,2106,
+4,Subparagraph,2106,Trusses,            2106  Trusses,21,2106,2106,2106
+2,Section,2107,Elastic Hosiery,    2107  Elastic Hosiery,21,2107,,
+3,Paragraph,2107,Elastic Hosiery,        2107  Elastic Hosiery,21,2107,2107,
+4,Subparagraph,2107,Elastic Hosiery,            2107  Elastic Hosiery,21,2107,2107,2107
+2,Section,2108,Oxygen Masks,    2108  Oxygen Masks,21,2108,,
+3,Paragraph,2108,Oxygen Masks,        2108  Oxygen Masks,21,2108,2108,
+4,Subparagraph,2108,Oxygen Masks,            2108  Oxygen Masks,21,2108,2108,2108
+2,Section,2112,Peak Flow Meters,    2112  Peak Flow Meters,21,2112,,
+3,Paragraph,2112,Peak Flow Meters,        2112  Peak Flow Meters,21,2112,2112,
+4,Subparagraph,2112,Peak Flow Meters,            2112  Peak Flow Meters,21,2112,2112,2112
+2,Section,2113,Catheter Maintenance Products,    2113  Catheter Maintenance Products,21,2113,,
+3,Paragraph,2113,Catheter Maintenance Products,        2113  Catheter Maintenance Products,21,2113,2113,
+4,Subparagraph,2113,Catheter Maintenance Products,            2113  Catheter Maintenance Products,21,2113,2113,2113
+2,Section,2114,Lubricant Gels,    2114  Lubricant Gels,21,2114,,
+3,Paragraph,2114,Lubricant Gels,        2114  Lubricant Gels,21,2114,2114,
+4,Subparagraph,2114,Lubricant Gels,            2114  Lubricant Gels,21,2114,2114,2114
+2,Section,2116,Irrigation Solutions,    2116  Irrigation Solutions,21,2116,,
+3,Paragraph,2116,Irrigation Solutions,        2116  Irrigation Solutions,21,2116,2116,
+4,Subparagraph,2116,Irrigation Solutions,            2116  Irrigation Solutions,21,2116,2116,2116
+2,Section,2117,Nasal Device,    2117  Nasal Device,21,2117,,
+3,Paragraph,2117,Nasal Device,        2117  Nasal Device,21,2117,2117,
+4,Subparagraph,2117,Nasal Device,            2117  Nasal Device,21,2117,2117,2117
+2,Section,2118,Erectile Dysfunction Devices,    2118  Erectile Dysfunction Devices,21,2118,,
+3,Paragraph,2118,Erectile Dysfunction Devices,        2118  Erectile Dysfunction Devices,21,2118,2118,
+4,Subparagraph,2118,Erectile Dysfunction Devices,            2118  Erectile Dysfunction Devices,21,2118,2118,2118
+2,Section,2119,Oral Film Forming Agents,    2119  Oral Film Forming Agents,21,2119,,
+3,Paragraph,2119,Oral Film Forming Agents,        2119  Oral Film Forming Agents,21,2119,2119,
+4,Subparagraph,2119,Oral Film Forming Agents,            2119  Oral Film Forming Agents,21,2119,2119,2119
+2,Section,2120,Venous Ulcer Compression System,    2120  Venous Ulcer Compression System,21,2120,,
+3,Paragraph,2120,Venous Ulcer Compression System,        2120  Venous Ulcer Compression System,21,2120,2120,
+4,Subparagraph,2120,Venous Ulcer Compression System,            2120  Venous Ulcer Compression System,21,2120,2120,2120
+2,Section,2121,Dry Mouth Products,    2121  Dry Mouth Products,21,2121,,
+3,Paragraph,2121,Dry Mouth Products,        2121  Dry Mouth Products,21,2121,2121,
+4,Subparagraph,2121,Dry Mouth Products,            2121  Dry Mouth Products,21,2121,2121,2121
+2,Section,2122,Emollients,    2122  Emollients,21,2122,,
+3,Paragraph,2122,Emollients,        2122  Emollients,21,2122,2122,
+4,Subparagraph,2122,Emollients,            2122  Emollients,21,2122,2122,2122
+2,Section,2123,Vaginal Moisturisers,    2123  Vaginal Moisturisers,21,2123,,
+3,Paragraph,2123,Vaginal Moisturisers,        2123  Vaginal Moisturisers,21,2123,2123,
+4,Subparagraph,2123,Vaginal Moisturisers,            2123  Vaginal Moisturisers,21,2123,2123,2123
+2,Section,2124,Nasal Products,    2124  Nasal Products,21,2124,,
+3,Paragraph,2124,Nasal Products,        2124  Nasal Products,21,2124,2124,
+4,Subparagraph,2124,Nasal Products,            2124  Nasal Products,21,2124,2124,2124
+2,Section,2125,Vaginal Dilators,    2125  Vaginal Dilators,21,2125,,
+3,Paragraph,2125,Vaginal Dilators,        2125  Vaginal Dilators,21,2125,2125,
+4,Subparagraph,2125,Vaginal Dilators,            2125  Vaginal Dilators,21,2125,2125,2125
+2,Section,2126,Leg Ulcer Wrap,    2126  Leg Ulcer Wrap,21,2126,,
+3,Paragraph,2126,Leg Ulcer Wrap,        2126  Leg Ulcer Wrap,21,2126,2126,
+4,Subparagraph,2126,Leg Ulcer Wrap,            2126  Leg Ulcer Wrap,21,2126,2126,2126
+2,Section,2127,Lymphoedema Garments,    2127  Lymphoedema Garments,21,2127,,
+3,Paragraph,2127,Lymphoedema Garments,        2127  Lymphoedema Garments,21,2127,2127,
+4,Subparagraph,2127,Lymphoedema Garments,            2127  Lymphoedema Garments,21,2127,2127,2127
+2,Section,2128,Anal Irrigation System,    2128  Anal Irrigation System,21,2128,,
+3,Paragraph,2128,Anal Irrigation System,        2128  Anal Irrigation System,21,2128,2128,
+4,Subparagraph,2128,Anal Irrigation System,            2128  Anal Irrigation System,21,2128,2128,2128
+2,Section,2129,Pressure Offloading Device,    2129  Pressure Offloading Device,21,2129,,
+3,Paragraph,2129,Pressure Offloading Device,        2129  Pressure Offloading Device,21,2129,2129,
+4,Subparagraph,2129,Pressure Offloading Device,            2129  Pressure Offloading Device,21,2129,2129,2129
+2,Section,2130,Eye Products,    2130  Eye Products,21,2130,,
+3,Paragraph,2130,Eye Products,        2130  Eye Products,21,2130,2130,
+4,Subparagraph,2130,Eye Products,            2130  Eye Products,21,2130,2130,2130
+2,Section,2131,Cycloidal Vibration Accessories,    2131  Cycloidal Vibration Accessories,21,2131,,
+3,Paragraph,2131,Cycloidal Vibration Accessories,        2131  Cycloidal Vibration Accessories,21,2131,2131,
+4,Subparagraph,2131,Cycloidal Vibration Accessories,            2131  Cycloidal Vibration Accessories,21,2131,2131,2131
+2,Section,2132,Inhalation Solutions,    2132  Inhalation Solutions,21,2132,,
+3,Paragraph,2132,Inhalation Solutions,        2132  Inhalation Solutions,21,2132,2132,
+4,Subparagraph,2132,Inhalation Solutions,            2132  Inhalation Solutions,21,2132,2132,2132
+2,Section,2133,Indwelling Pleural Cath Drain System,    2133  Indwelling Pleural Cath Drain System,21,2133,,
+3,Paragraph,2133,Indwelling Pleural Cath Drain System,        2133  Indwelling Pleural Cath Drain System,21,2133,2133,
+4,Subparagraph,2133,Indwelling Pleural Cath Drain System,            2133  Indwelling Pleural Cath Drain System,21,2133,2133,2133
+2,Section,2134,Vaginal PH Correction Products,    2134  Vaginal PH Correction Products,21,2134,,
+3,Paragraph,2134,Vaginal PH Correction Products,        2134  Vaginal PH Correction Products,21,2134,2134,
+4,Subparagraph,2134,Vaginal PH Correction Products,            2134  Vaginal PH Correction Products,21,2134,2134,2134
+2,Section,2135,Acne Treatment,    2135  Acne Treatment,21,2135,,
+3,Paragraph,2135,Acne Treatment,        2135  Acne Treatment,21,2135,2135,
+4,Subparagraph,2135,Acne Treatment,            2135  Acne Treatment,21,2135,2135,2135
+2,Section,2136,Adhesive Dressing Remover Ster Silicone,    2136  Adhesive Dressing Remover Ster Silicone,21,2136,,
+3,Paragraph,2136,Adhesive Dressing Remover Ster Silicone,        2136  Adhesive Dressing Remover Ster Silicone,21,2136,2136,
+4,Subparagraph,2136,Adhesive Dressing Remover Ster Silicone,            2136  Adhesive Dressing Remover Ster Silicone,21,2136,2136,2136
+2,Section,2137,Pelvic Toning Devices,    2137  Pelvic Toning Devices,21,2137,,
+3,Paragraph,2137,Pelvic Toning Devices,        2137  Pelvic Toning Devices,21,2137,2137,
+4,Subparagraph,2137,Pelvic Toning Devices,            2137  Pelvic Toning Devices,21,2137,2137,2137
+2,Section,2138,Low Friction Products,    2138  Low Friction Products,21,2138,,
+3,Paragraph,2138,Low Friction Products,        2138  Low Friction Products,21,2138,2138,
+4,Subparagraph,2138,Low Friction Products,            2138  Low Friction Products,21,2138,2138,2138
+2,Section,2139,Prosthetic Adhesives,    2139  Prosthetic Adhesives,21,2139,,
+3,Paragraph,2139,Prosthetic Adhesives,        2139  Prosthetic Adhesives,21,2139,2139,
+4,Subparagraph,2139,Prosthetic Adhesives,            2139  Prosthetic Adhesives,21,2139,2139,2139
+2,Section,2140,Bacterial Decolonisation Products,    2140  Bacterial Decolonisation Products,21,2140,,
+3,Paragraph,2140,Bacterial Decolonisation Products,        2140  Bacterial Decolonisation Products,21,2140,2140,
+4,Subparagraph,2140,Bacterial Decolonisation Products,            2140  Bacterial Decolonisation Products,21,2140,2140,2140
+2,Section,2141,Debridement Device,    2141  Debridement Device,21,2141,,
+3,Paragraph,2141,Debridement Device,        2141  Debridement Device,21,2141,2141,
+4,Subparagraph,2141,Debridement Device,            2141  Debridement Device,21,2141,2141,2141
+2,Section,2142,Jaw Rehabilitation Device,    2142  Jaw Rehabilitation Device,21,2142,,
+3,Paragraph,2142,Jaw Rehabilitation Device,        2142  Jaw Rehabilitation Device,21,2142,2142,
+4,Subparagraph,2142,Jaw Rehabilitation Device,            2142  Jaw Rehabilitation Device,21,2142,2142,2142
+2,Section,2143,Micro-Enema - Sodium Citrate,    2143  Micro-Enema - Sodium Citrate,21,2143,,
+3,Paragraph,2143,Micro-Enema - Sodium Citrate,        2143  Micro-Enema - Sodium Citrate,21,2143,2143,
+4,Subparagraph,2143,Micro-Enema - Sodium Citrate,            2143  Micro-Enema - Sodium Citrate,21,2143,2143,2143
+2,Section,2144,Devices for Adjunctive Treatment of Hypertension,    2144  Devices for Adjunctive Treatment of Hypertension,21,2144,,
+3,Paragraph,2144,Devices for Adjunctive Treatment of Hypertension,        2144  Devices for Adjunctive Treatment of Hypertension,21,2144,2144,
+4,Subparagraph,2144,Devices for Adjunctive Treatment of Hypertension,            2144  Devices for Adjunctive Treatment of Hypertension,21,2144,2144,2144
+2,Section,2145,Douches,    2145  Douches,21,2145,,
+3,Paragraph,2145,Douches,        2145  Douches,21,2145,2145,
+4,Subparagraph,2145,Douches,            2145  Douches,21,2145,2145,2145
+2,Section,2146,Hernia Support Garments,    2146  Hernia Support Garments,21,2146,,
+3,Paragraph,2146,Hernia Support Garments,        2146  Hernia Support Garments,21,2146,2146,
+4,Subparagraph,2146,Hernia Support Garments,            2146  Hernia Support Garments,21,2146,2146,2146
+2,Section,2147,Dev For Fungal Nail Infections,    2147  Dev For Fungal Nail Infections,21,2147,,
+3,Paragraph,2147,Dev For Fungal Nail Infections,        2147  Dev For Fungal Nail Infections,21,2147,2147,
+4,Subparagraph,2147,Dev For Fungal Nail Infections,            2147  Dev For Fungal Nail Infections,21,2147,2147,2147
+2,Section,2148,Detection Sensor Interstitial Fluid/Gluc,    2148  Detection Sensor Interstitial Fluid/Gluc,21,2148,,
+3,Paragraph,2148,Detection Sensor Interstitial Fluid/Gluc,        2148  Detection Sensor Interstitial Fluid/Gluc,21,2148,2148,
+4,Subparagraph,2148,Detection Sensor Interstitial Fluid/Gluc,            2148  Detection Sensor Interstitial Fluid/Gluc,21,2148,2148,2148
+2,Section,2149,Pulsed Electromagnetic Stimulator,    2149  Pulsed Electromagnetic Stimulator,21,2149,,
+3,Paragraph,2149,Pulsed Electromagnetic Stimulator,        2149  Pulsed Electromagnetic Stimulator,21,2149,2149,
+4,Subparagraph,2149,Pulsed Electromagnetic Stimulator,            2149  Pulsed Electromagnetic Stimulator,21,2149,2149,2149
+1,Chapter,22,Incontinence Appliances,22  Incontinence Appliances,22,,,
+2,Section,2202,Anal Plugs,    2202  Anal Plugs,22,2202,,
+3,Paragraph,2202,Anal Plugs,        2202  Anal Plugs,22,2202,2202,
+4,Subparagraph,2202,Anal Plugs,            2202  Anal Plugs,22,2202,2202,2202
+2,Section,2205,Catheter Valves,    2205  Catheter Valves,22,2205,,
+3,Paragraph,2205,Catheter Valves,        2205  Catheter Valves,22,2205,2205,
+4,Subparagraph,2205,Catheter Valves,            2205  Catheter Valves,22,2205,2205,2205
+2,Section,2210,Drainable Dribbling Appliances,    2210  Drainable Dribbling Appliances,22,2210,,
+3,Paragraph,2210,Drainable Dribbling Appliances,        2210  Drainable Dribbling Appliances,22,2210,2210,
+4,Subparagraph,2210,Drainable Dribbling Appliances,            2210  Drainable Dribbling Appliances,22,2210,2210,2210
+2,Section,2215,Faecal Collectors,    2215  Faecal Collectors,22,2215,,
+3,Paragraph,2215,Faecal Collectors,        2215  Faecal Collectors,22,2215,2215,
+4,Subparagraph,2215,Faecal Collectors,            2215  Faecal Collectors,22,2215,2215,2215
+2,Section,2220,Incontinence Belts,    2220  Incontinence Belts,22,2220,,
+3,Paragraph,2220,Incontinence Belts,        2220  Incontinence Belts,22,2220,2220,
+4,Subparagraph,2220,Incontinence Belts,            2220  Incontinence Belts,22,2220,2220,2220
+2,Section,2230,Incontinence Sheaths,    2230  Incontinence Sheaths,22,2230,,
+3,Paragraph,2230,Incontinence Sheaths,        2230  Incontinence Sheaths,22,2230,2230,
+4,Subparagraph,2230,Incontinence Sheaths,            2230  Incontinence Sheaths,22,2230,2230,2230
+2,Section,2240,Incontinence Sheath Fixing Strips & Adh,    2240  Incontinence Sheath Fixing Strips & Adh,22,2240,,
+3,Paragraph,2240,Incontinence Sheath Fixing Strips & Adh,        2240  Incontinence Sheath Fixing Strips & Adh,22,2240,2240,
+4,Subparagraph,2240,Incontinence Sheath Fixing Strips & Adh,            2240  Incontinence Sheath Fixing Strips & Adh,22,2240,2240,2240
+2,Section,2250,Leg Bags,    2250  Leg Bags,22,2250,,
+3,Paragraph,2250,Leg Bags,        2250  Leg Bags,22,2250,2250,
+4,Subparagraph,2250,Leg Bags,            2250  Leg Bags,22,2250,2250,2250
+2,Section,2260,Night Drainage Bags,    2260  Night Drainage Bags,22,2260,,
+3,Paragraph,2260,Night Drainage Bags,        2260  Night Drainage Bags,22,2260,2260,
+4,Subparagraph,2260,Night Drainage Bags,            2260  Night Drainage Bags,22,2260,2260,2260
+2,Section,2270,Suspensory Systems,    2270  Suspensory Systems,22,2270,,
+3,Paragraph,2270,Suspensory Systems,        2270  Suspensory Systems,22,2270,2270,
+4,Subparagraph,2270,Suspensory Systems,            2270  Suspensory Systems,22,2270,2270,2270
+2,Section,2280,Tubing And Accessories,    2280  Tubing And Accessories,22,2280,,
+3,Paragraph,2280,Tubing And Accessories,        2280  Tubing And Accessories,22,2280,2280,
+4,Subparagraph,2280,Tubing And Accessories,            2280  Tubing And Accessories,22,2280,2280,2280
+2,Section,2285,Insert For Female Stress Incont,    2285  Insert For Female Stress Incont,22,2285,,
+3,Paragraph,2285,Insert For Female Stress Incont,        2285  Insert For Female Stress Incont,22,2285,2285,
+4,Subparagraph,2285,Insert For Female Stress Incont,            2285  Insert For Female Stress Incont,22,2285,2285,2285
+2,Section,2290,Urinal Systems,    2290  Urinal Systems,22,2290,,
+3,Paragraph,2290,Urinal Systems,        2290  Urinal Systems,22,2290,2290,
+4,Subparagraph,2290,Urinal Systems,            2290  Urinal Systems,22,2290,2290,2290
+1,Chapter,23,Stoma Appliances,23  Stoma Appliances,23,,,
+2,Section,2305,Adhesive Discs/Rings/Pads/Plasters,    2305  Adhesive Discs/Rings/Pads/Plasters,23,2305,,
+3,Paragraph,2305,Adhesive Discs/Rings/Pads/Plasters,        2305  Adhesive Discs/Rings/Pads/Plasters,23,2305,2305,
+4,Subparagraph,2305,Adhesive Discs/Rings/Pads/Plasters,            2305  Adhesive Discs/Rings/Pads/Plasters,23,2305,2305,2305
+2,Section,2310,Adhesive (Pastes/Sprays/Solutions),    2310  Adhesive (Pastes/Sprays/Solutions),23,2310,,
+3,Paragraph,2310,Adhesive (Pastes/Sprays/Solutions),        2310  Adhesive (Pastes/Sprays/Solutions),23,2310,2310,
+4,Subparagraph,2310,Adhesive (Pastes/Sprays/Solutions),            2310  Adhesive (Pastes/Sprays/Solutions),23,2310,2310,2310
+2,Section,2315,Adhesive Removers (Sprays/Liquids/Wipes),    2315  Adhesive Removers (Sprays/Liquids/Wipes),23,2315,,
+3,Paragraph,2315,Adhesive Removers (Sprays/Liquids/Wipes),        2315  Adhesive Removers (Sprays/Liquids/Wipes),23,2315,2315,
+4,Subparagraph,2315,Adhesive Removers (Sprays/Liquids/Wipes),            2315  Adhesive Removers (Sprays/Liquids/Wipes),23,2315,2315,2315
+2,Section,2320,Bag Closures,    2320  Bag Closures,23,2320,,
+3,Paragraph,2320,Bag Closures,        2320  Bag Closures,23,2320,2320,
+4,Subparagraph,2320,Bag Closures,            2320  Bag Closures,23,2320,2320,2320
+2,Section,2325,Bag Covers,    2325  Bag Covers,23,2325,,
+3,Paragraph,2325,Bag Covers,        2325  Bag Covers,23,2325,2325,
+4,Subparagraph,2325,Bag Covers,            2325  Bag Covers,23,2325,2325,2325
+2,Section,2330,Belts,    2330  Belts,23,2330,,
+3,Paragraph,2330,Belts,        2330  Belts,23,2330,2330,
+4,Subparagraph,2330,Belts,            2330  Belts,23,2330,2330,2330
+2,Section,2335,Colostomy Bags,    2335  Colostomy Bags,23,2335,,
+3,Paragraph,2335,Colostomy Bags,        2335  Colostomy Bags,23,2335,2335,
+4,Subparagraph,2335,Colostomy Bags,            2335  Colostomy Bags,23,2335,2335,2335
+2,Section,2340,Colostomy Sets,    2340  Colostomy Sets,23,2340,,
+3,Paragraph,2340,Colostomy Sets,        2340  Colostomy Sets,23,2340,2340,
+4,Subparagraph,2340,Colostomy Sets,            2340  Colostomy Sets,23,2340,2340,2340
+2,Section,2345,Deodorants,    2345  Deodorants,23,2345,,
+3,Paragraph,2345,Deodorants,        2345  Deodorants,23,2345,2345,
+4,Subparagraph,2345,Deodorants,            2345  Deodorants,23,2345,2345,2345
+2,Section,2346,Discharge Solidifying Agents,    2346  Discharge Solidifying Agents,23,2346,,
+3,Paragraph,2346,Discharge Solidifying Agents,        2346  Discharge Solidifying Agents,23,2346,2346,
+4,Subparagraph,2346,Discharge Solidifying Agents,            2346  Discharge Solidifying Agents,23,2346,2346,2346
+2,Section,2350,Filters/Bridges,    2350  Filters/Bridges,23,2350,,
+3,Paragraph,2350,Filters/Bridges,        2350  Filters/Bridges,23,2350,2350,
+4,Subparagraph,2350,Filters/Bridges,            2350  Filters/Bridges,23,2350,2350,2350
+2,Section,2355,Flanges,    2355  Flanges,23,2355,,
+3,Paragraph,2355,Flanges,        2355  Flanges,23,2355,2355,
+4,Subparagraph,2355,Flanges,            2355  Flanges,23,2355,2355,2355
+2,Section,2360,Ileostomy Bags,    2360  Ileostomy Bags,23,2360,,
+3,Paragraph,2360,Ileostomy Bags,        2360  Ileostomy Bags,23,2360,2360,
+4,Subparagraph,2360,Ileostomy Bags,            2360  Ileostomy Bags,23,2360,2360,2360
+2,Section,2365,Ileostomy Sets,    2365  Ileostomy Sets,23,2365,,
+3,Paragraph,2365,Ileostomy Sets,        2365  Ileostomy Sets,23,2365,2365,
+4,Subparagraph,2365,Ileostomy Sets,            2365  Ileostomy Sets,23,2365,2365,2365
+2,Section,2370,Irrigation Washout Appliances,    2370  Irrigation Washout Appliances,23,2370,,
+3,Paragraph,2370,Irrigation Washout Appliances,        2370  Irrigation Washout Appliances,23,2370,2370,
+4,Subparagraph,2370,Irrigation Washout Appliances,            2370  Irrigation Washout Appliances,23,2370,2370,2370
+2,Section,2375,Pressure Plates/Shields,    2375  Pressure Plates/Shields,23,2375,,
+3,Paragraph,2375,Pressure Plates/Shields,        2375  Pressure Plates/Shields,23,2375,2375,
+4,Subparagraph,2375,Pressure Plates/Shields,            2375  Pressure Plates/Shields,23,2375,2375,2375
+2,Section,2380,Skin Fillers And Protectives,    2380  Skin Fillers And Protectives,23,2380,,
+3,Paragraph,2380,Skin Fillers And Protectives,        2380  Skin Fillers And Protectives,23,2380,2380,
+4,Subparagraph,2380,Skin Fillers And Protectives,            2380  Skin Fillers And Protectives,23,2380,2380,2380
+2,Section,2385,Skin Protectors,    2385  Skin Protectors,23,2385,,
+3,Paragraph,2385,Skin Protectors,        2385  Skin Protectors,23,2385,2385,
+4,Subparagraph,2385,Skin Protectors,            2385  Skin Protectors,23,2385,2385,2385
+2,Section,2390,Stoma Caps/Dressings,    2390  Stoma Caps/Dressings,23,2390,,
+3,Paragraph,2390,Stoma Caps/Dressings,        2390  Stoma Caps/Dressings,23,2390,2390,
+4,Subparagraph,2390,Stoma Caps/Dressings,            2390  Stoma Caps/Dressings,23,2390,2390,2390
+2,Section,2392,Tubing & Accessories,    2392  Tubing & Accessories,23,2392,,
+3,Paragraph,2392,Tubing & Accessories,        2392  Tubing & Accessories,23,2392,2392,
+4,Subparagraph,2392,Tubing & Accessories,            2392  Tubing & Accessories,23,2392,2392,2392
+2,Section,2394,Two Piece Ostomy Systems,    2394  Two Piece Ostomy Systems,23,2394,,
+3,Paragraph,2394,Two Piece Ostomy Systems,        2394  Two Piece Ostomy Systems,23,2394,2394,
+4,Subparagraph,2394,Two Piece Ostomy Systems,            2394  Two Piece Ostomy Systems,23,2394,2394,2394
+2,Section,2396,Urostomy Bags,    2396  Urostomy Bags,23,2396,,
+3,Paragraph,2396,Urostomy Bags,        2396  Urostomy Bags,23,2396,2396,
+4,Subparagraph,2396,Urostomy Bags,            2396  Urostomy Bags,23,2396,2396,2396
+2,Section,2398,Urostomy Sets,    2398  Urostomy Sets,23,2398,,
+3,Paragraph,2398,Urostomy Sets,        2398  Urostomy Sets,23,2398,2398,
+4,Subparagraph,2398,Urostomy Sets,            2398  Urostomy Sets,23,2398,2398,2398
+2,Section,2399,Leakage Notification System,    2399  Leakage Notification System,23,2399,,
+3,Paragraph,2399,Leakage Notification System,        2399  Leakage Notification System,23,2399,2399,
+4,Subparagraph,2399,Leakage Notification System,            2399  Leakage Notification System,23,2399,2399,2399
