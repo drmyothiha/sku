@@ -8,17 +8,13 @@ declare(strict_types=1);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>BNF Medicine Browser</title>
     <link rel="stylesheet" href="../bmsd/bmsd/bmsd/fontawesome/css/all.min.css">
-    <link rel="stylesheet" href="assets/css/bnf.css?v=20260613-07">
+    <link rel="stylesheet" href="assets/css/bnf.css?v=20260613-08">
 </head>
 <body>
     <div id="app">
         <header class="top-bar">
             <a class="brand" href="index.php" aria-label="BNF browser home">
-                <span class="brand-mark">BNF</span>
-                <span>
-                    <strong>BNF Medicine Browser</strong>
-                    <small>Chapter catalogue</small>
-                </span>
+                <img class="brand-logo" src="logo.png" alt="BNF Medicine Browser">
             </a>
 
             <nav class="top-menu" aria-label="Main navigation">
@@ -87,6 +83,21 @@ declare(strict_types=1);
                             <span id="bnf-item-count"></span>
                         </div>
 
+                        <form class="custom-presentation-form" id="custom-presentation-form" autocomplete="off" hidden>
+                            <label>
+                                <span>Custom presentation</span>
+                                <input type="text" id="custom-presentation-name" placeholder="Hydrogen peroxide 7% solution" required>
+                            </label>
+                            <label>
+                                <span>Code suffix</span>
+                                <input type="text" id="custom-presentation-suffix" placeholder="LC07" maxlength="4" required>
+                            </label>
+                            <button class="bnf-primary" type="submit">
+                                <i class="fas fa-plus"></i>
+                                Add
+                            </button>
+                        </form>
+
                         <div class="bnf-main-grid">
                             <div class="bnf-results" id="bnf-results">
                                 <div class="bnf-empty">Choose a folder or search the catalogue.</div>
@@ -117,6 +128,6 @@ declare(strict_types=1);
         </main>
     </div>
 
-    <script src="assets/js/bnf.js?v=20260613-07"></script>
+    <script src="assets/js/bnf.js?v=20260613-09"></script>
 </body>
 </html>

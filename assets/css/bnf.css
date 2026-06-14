@@ -78,9 +78,16 @@ button {
     flex: 0 0 auto;
     display: inline-flex;
     align-items: center;
-    gap: 12px;
     color: var(--text);
     text-decoration: none;
+}
+
+.brand-logo {
+    display: block;
+    width: auto;
+    height: 52px;
+    max-width: 220px;
+    object-fit: contain;
 }
 
 .brand-mark,
@@ -310,11 +317,22 @@ button {
     background: #ffffff;
 }
 
+.bnf-secondary.danger {
+    color: var(--red);
+    border-color: var(--red);
+}
+
 .bnf-primary:hover,
 .bnf-secondary:hover:not(:disabled) {
     color: #ffffff;
     background: #154360;
     border-color: #154360;
+}
+
+.bnf-secondary.danger:hover:not(:disabled) {
+    color: #ffffff;
+    background: var(--red);
+    border-color: var(--red);
 }
 
 .bnf-secondary:disabled {
@@ -499,6 +517,41 @@ button {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
 }
 
+.custom-presentation-form {
+    flex: 0 0 auto;
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) 120px auto;
+    gap: 8px;
+    align-items: end;
+    padding: 10px;
+    border-bottom: 1px solid var(--border);
+    background: #eef3f5;
+}
+
+.custom-presentation-form[hidden] {
+    display: none;
+}
+
+.custom-presentation-form label {
+    display: grid;
+    gap: 4px;
+}
+
+.custom-presentation-form label span {
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.custom-presentation-form input {
+    min-height: 36px;
+    padding: 7px 9px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: #ffffff;
+}
+
 .bnf-results {
     padding: 10px;
     overflow: auto;
@@ -532,20 +585,28 @@ button {
     letter-spacing: 0;
 }
 
+.source-badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 20px;
+    margin-left: 6px;
+    padding: 2px 6px;
+    border-radius: 6px;
+    color: #ffffff;
+    background: var(--amber);
+    font-size: 0.68rem;
+    font-weight: 700;
+    vertical-align: middle;
+}
+
+.detail-source {
+    margin-bottom: 12px;
+}
+
 .bnf-item p {
     margin: 0;
     color: var(--text-soft);
     font-size: 0.8rem;
-}
-
-.bnf-item .bnf-brand-line {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    margin-top: 5px;
-    color: var(--teal-dark);
-    font-size: 0.76rem;
-    font-weight: 700;
 }
 
 .bnf-path {
@@ -601,6 +662,67 @@ button {
     font-size: 0.8rem;
 }
 
+.custom-detail-editor {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin: 0 0 12px;
+    padding: 10px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: #eef3f5;
+}
+
+.custom-detail-editor[hidden],
+.custom-detail-tools[hidden],
+.custom-delete-confirm[hidden] {
+    display: none;
+}
+
+.custom-detail-editor label {
+    display: grid;
+    gap: 4px;
+}
+
+.custom-detail-editor label span {
+    color: var(--muted);
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.custom-detail-editor input {
+    width: 100%;
+    min-height: 36px;
+    padding: 7px 9px;
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    background: #ffffff;
+}
+
+.custom-detail-actions,
+.custom-detail-tools,
+.custom-delete-confirm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin: 0 0 12px;
+}
+
+.custom-detail-actions {
+    grid-column: 1 / -1;
+}
+
+.custom-delete-confirm {
+    padding: 8px;
+    border: 1px solid #f1aeb5;
+    border-radius: 7px;
+    color: var(--red);
+    background: #fff5f5;
+    font-size: 0.82rem;
+}
+
 .detail-list {
     display: grid;
     gap: 8px;
@@ -649,232 +771,6 @@ button {
     font-family: Consolas, 'Courier New', monospace;
     font-size: 0.78rem;
     overflow-wrap: anywhere;
-}
-
-.brand-panel {
-    display: grid;
-    gap: 10px;
-    margin-top: 14px;
-    padding-top: 12px;
-    border-top: 1px solid var(--border);
-}
-
-.brand-panel-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-}
-
-.brand-panel-header h3 {
-    margin: 0;
-    color: var(--text);
-    font-size: 0.92rem;
-}
-
-.brand-panel-header span {
-    color: var(--muted);
-    font-size: 0.75rem;
-    text-transform: uppercase;
-}
-
-.brand-list {
-    display: grid;
-    gap: 8px;
-}
-
-.brand-card {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 10px;
-    padding: 9px;
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    background: #ffffff;
-}
-
-.brand-card h4 {
-    margin: 0 0 4px;
-    color: var(--teal-dark);
-    font-size: 0.9rem;
-}
-
-.brand-card p {
-    margin: 2px 0 0;
-    color: var(--text-soft);
-    font-size: 0.75rem;
-    line-height: 1.35;
-}
-
-.brand-card-actions {
-    display: flex;
-    align-items: flex-start;
-    gap: 5px;
-}
-
-.brand-status {
-    align-self: center;
-    padding: 3px 6px;
-    border-radius: 999px;
-    font-size: 0.68rem;
-    font-weight: 700;
-    text-transform: uppercase;
-}
-
-.brand-status.active {
-    color: #0f5132;
-    background: #d1e7dd;
-}
-
-.brand-status.inactive {
-    color: #842029;
-    background: #f8d7da;
-}
-
-.icon-btn {
-    width: 30px;
-    height: 30px;
-    display: inline-grid;
-    place-items: center;
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    color: var(--teal-dark);
-    background: #ffffff;
-    cursor: pointer;
-}
-
-.icon-btn:hover {
-    color: #ffffff;
-    background: var(--teal-dark);
-    border-color: var(--teal-dark);
-}
-
-.icon-btn.danger {
-    color: var(--red);
-}
-
-.icon-btn.danger:hover {
-    color: #ffffff;
-    background: var(--red);
-    border-color: var(--red);
-}
-
-.brand-form {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 8px;
-    padding: 10px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    background: var(--surface);
-}
-
-.brand-field {
-    display: grid;
-    gap: 4px;
-    color: var(--text-soft);
-    font-size: 0.74rem;
-    font-weight: 700;
-}
-
-.brand-field input {
-    width: 100%;
-    min-height: 34px;
-    padding: 7px 9px;
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    color: var(--text);
-    background: #ffffff;
-    font-size: 0.82rem;
-    font-weight: 400;
-}
-
-.brand-name-field {
-    position: relative;
-}
-
-.brand-autocomplete {
-    position: absolute;
-    z-index: 130;
-    top: calc(100% + 4px);
-    left: 0;
-    right: 0;
-    display: none;
-    max-height: 220px;
-    overflow-y: auto;
-    padding: 5px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    background: #ffffff;
-    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.2);
-}
-
-.brand-autocomplete.show {
-    display: grid;
-    gap: 4px;
-}
-
-.brand-suggestion {
-    width: 100%;
-    display: grid;
-    gap: 2px;
-    padding: 7px 8px;
-    border: 1px solid var(--border);
-    border-radius: 7px;
-    background: #ffffff;
-    text-align: left;
-    cursor: pointer;
-}
-
-.brand-suggestion:hover,
-.brand-suggestion.highlight {
-    border-color: var(--teal-dark);
-    background: #f0f7fa;
-}
-
-.brand-suggestion strong,
-.brand-suggestion span {
-    display: block;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-}
-
-.brand-suggestion strong {
-    color: var(--teal-dark);
-    font-size: 0.82rem;
-}
-
-.brand-suggestion span,
-.brand-suggestion-empty {
-    color: var(--muted);
-    font-size: 0.72rem;
-}
-
-.brand-suggestion-empty {
-    padding: 8px;
-    text-align: center;
-}
-
-.brand-check {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    color: var(--text-soft);
-    font-size: 0.8rem;
-}
-
-.brand-actions {
-    display: flex;
-    justify-content: flex-end;
-    gap: 8px;
-}
-
-.brand-actions .bnf-primary,
-.brand-actions .bnf-secondary {
-    min-height: 34px;
-    padding: 7px 10px;
-    font-size: 0.78rem;
 }
 
 .bnf-pagination {
@@ -931,6 +827,10 @@ button {
         grid-template-columns: 1fr;
     }
 
+    .custom-presentation-form {
+        grid-template-columns: 1fr;
+    }
+
     .bnf-explorer {
         min-height: 720px;
     }
@@ -944,6 +844,10 @@ button {
     .bnf-detail {
         border-left: 0;
         border-top: 1px solid var(--border);
+    }
+
+    .custom-detail-editor {
+        grid-template-columns: 1fr;
     }
 
     .bnf-toolbar {

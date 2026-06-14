@@ -23,30 +23,6 @@ SET time_zone = "+00:00";
 
 -- --------------------------------------------------------
 
---
--- Table structure for table `bnf_brand_links`
---
-
-CREATE TABLE `bnf_brand_links` (
-  `id` int(10) UNSIGNED NOT NULL,
-  `bnf_presentation_code` varchar(15) NOT NULL,
-  `brand_id` int(10) UNSIGNED NOT NULL,
-  `pack_size` varchar(80) DEFAULT NULL,
-  `registration_no` varchar(120) DEFAULT NULL,
-  `remark` varchar(255) DEFAULT NULL,
-  `is_active` tinyint(1) NOT NULL DEFAULT 1,
-  `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
-  `updated_at` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
---
--- Dumping data for table `bnf_brand_links`
---
-
-INSERT INTO `bnf_brand_links` (`id`, `bnf_presentation_code`, `brand_id`, `pack_size`, `registration_no`, `remark`, `is_active`, `created_at`, `updated_at`) VALUES
-(2, '0906026M0AAAGAG', 2, '100', 'xxxxxx', NULL, 1, '2026-06-13 05:15:36', '2026-06-13 05:15:36'),
-(4, '0906026M0AAAFAF', 2, NULL, NULL, NULL, 1, '2026-06-13 05:28:15', '2026-06-13 05:28:15');
-
 -- --------------------------------------------------------
 
 --
@@ -55618,37 +55594,11 @@ INSERT INTO `bnf_code_current_202605_version_90` (`YEAR_MONTH`, `BNF_CHAPTER`, `
 
 -- --------------------------------------------------------
 
---
--- Table structure for table `brands`
---
 
-CREATE TABLE `brands` (
-  `id` int(10) UNSIGNED NOT NULL,
-  `brand_name` varchar(160) NOT NULL,
-  `manufacturer` varchar(160) DEFAULT NULL,
-  `country` varchar(100) DEFAULT NULL,
-  `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
-  `updated_at` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp()
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
---
--- Dumping data for table `brands`
---
-
-INSERT INTO `brands` (`id`, `brand_name`, `manufacturer`, `country`, `created_at`, `updated_at`) VALUES
-(2, 'Aneurine', 'YSI', 'Myanmar', '2026-06-13 05:15:36', '2026-06-13 05:15:36');
 
 --
 -- Indexes for dumped tables
 --
-
---
--- Indexes for table `bnf_brand_links`
---
-ALTER TABLE `bnf_brand_links`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `idx_bnf_presentation_code` (`bnf_presentation_code`),
-  ADD KEY `idx_brand_id` (`brand_id`);
 
 --
 -- Indexes for table `bnf_code_current_202605_version_90`
@@ -55659,39 +55609,9 @@ ALTER TABLE `bnf_code_current_202605_version_90`
   ADD KEY `idx_substance_code` (`BNF_CHEMICAL_SUBSTANCE_CODE`);
 
 --
--- Indexes for table `brands`
---
-ALTER TABLE `brands`
-  ADD PRIMARY KEY (`id`),
-  ADD KEY `idx_brand_name` (`brand_name`),
-  ADD KEY `idx_manufacturer` (`manufacturer`),
-  ADD KEY `idx_country` (`country`);
-
---
 -- AUTO_INCREMENT for dumped tables
 --
 
---
--- AUTO_INCREMENT for table `bnf_brand_links`
---
-ALTER TABLE `bnf_brand_links`
-  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
-
---
--- AUTO_INCREMENT for table `brands`
---
-ALTER TABLE `brands`
-  MODIFY `id` int(10) UNSIGNED NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=4;
-
---
--- Constraints for dumped tables
---
-
---
--- Constraints for table `bnf_brand_links`
---
-ALTER TABLE `bnf_brand_links`
-  ADD CONSTRAINT `fk_bnf_brand_links_brand` FOREIGN KEY (`brand_id`) REFERENCES `brands` (`id`) ON DELETE CASCADE;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
